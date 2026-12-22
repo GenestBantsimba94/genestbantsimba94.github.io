@@ -1,0 +1,4 @@
+# Fichiers système à ne jamais publier
+Thumbs.db
+desktop.ini
+.DS_Store

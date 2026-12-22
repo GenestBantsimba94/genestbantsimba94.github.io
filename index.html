@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genest Bantsimba — IT Operations &amp; Project Management</title>
+  <meta name="description" content="Portfolio de Genest Bantsimba, ingénieur IT : opérations, support, gestion d'incidents et coordination de projets IT. MBA en Management de Projets IT.">
+  <meta name="author" content="Genest Bantsimba">
+  <meta name="theme-color" content="#071523">
+  <link rel="canonical" href="https://genestbantsimba94.github.io/">
+
+  <!-- Open Graph / réseaux sociaux -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Genest Bantsimba — Portfolio">
+  <meta property="og:title" content="Genest Bantsimba — IT Operations &amp; Project Management">
+  <meta property="og:description" content="De la maîtrise des opérations IT au pilotage des projets. Découvrez mon parcours, mes expertises et mes réalisations.">
+  <meta property="og:url" content="https://genestbantsimba94.github.io/">
+  <meta property="og:image" content="https://genestbantsimba94.github.io/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portfolio de Genest Bantsimba — IT Operations & Project Management">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Genest Bantsimba — IT Operations &amp; Project Management">
+  <meta name="twitter:description" content="De la maîtrise des opérations IT au pilotage des projets.">
+  <meta name="twitter:image" content="https://genestbantsimba94.github.io/assets/images/og-cover.jpg">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Genest Bantsimba",
+    "givenName": "Genest Christ Loïc",
+    "familyName": "Bantsimba Mouanga",
+    "jobTitle": "Ingénieur Ops-Support",
+    "description": "Ingénieur IT spécialisé en opérations, support, gestion d'incidents et coordination de projets IT. MBA en Management de Projets IT.",
+    "url": "https://genestbantsimba94.github.io/",
+    "email": "mailto:genestbantsimba@gmail.com",
+    "telephone": "+221708713104",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dakar",
+      "addressCountry": "SN"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Myriad Connect"
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "HECI"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/genest-bantsimba/"
+    ],
+    "knowsAbout": [
+      "IT Operations",
+      "Incident Management",
+      "Project Management",
+      "BPMN",
+      "Linux",
+      "Windows Server",
+      "MySQL",
+      "HAProxy",
+      "IT Service Management"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- Bibliothèque d'icônes (SVG intégrés, aucune dépendance externe) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 19h16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.2 4.2L19 6.5"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01M12 7h5M12 17h5"/></symbol>
+    <symbol id="i-itsm" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 1-8.5 6"/><path d="M3 4v5h5"/><path d="M12 8v4l2.8 1.7"/></symbol>
+    <symbol id="i-project" viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></symbol>
+    <symbol id="i-process" viewBox="0 0 24 24"><rect x="2.5" y="9" width="7" height="6" rx="1.5"/><rect x="14.5" y="3" width="7" height="6" rx="1.5"/><rect x="14.5" y="15" width="7" height="6" rx="1.5"/><path d="M9.5 12H12M12 12V6h2.5M12 12v6h2.5"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c3 2 9 2 12 0v-4.5M22 9v6"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 2.5 14.6 5l3.5-.2.7 3.4 3 1.8-1.6 3.1 1.6 3.1-3 1.8-.7 3.4-3.5-.2L12 23.5 9.4 21l-3.5.2-.7-3.4-3-1.8L3.8 12.9 2.2 9.8l3-1.8.7-3.4L9.4 4.8 12 2.5Z"/><path d="m8.5 12 2.3 2.3 4.7-4.8"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.5"/></symbol>
+    <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></symbol>
+  </svg>
+
+  <!-- Barre de progression de lecture -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- EN-TÊTE -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Genest Bantsimba — retour à l'accueil">
+        <span class="brand-mark" aria-hidden="true">GB<span>.</span></span>
+        <span class="brand-text"><strong>Genest Bantsimba</strong><small>IT Operations &amp; Projects</small></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#accueil" data-nav="accueil">Accueil</a></li>
+          <li><a class="nav-link" href="#apropos" data-nav="apropos">À propos</a></li>
+          <li><a class="nav-link" href="#expertises" data-nav="expertises">Expertises</a></li>
+          <li><a class="nav-link" href="#experiences" data-nav="experiences">Expériences</a></li>
+          <li><a class="nav-link" href="#projets" data-nav="projets">Projets</a></li>
+          <li><a class="nav-link" href="#formation" data-nav="formation">Formation</a></li>
+          <li><a class="nav-link" href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-extra">
+          <p class="nav-mobile-label">IT Operations &amp; Project Management</p>
+          <p class="nav-mobile-text">Ingénieur IT, opérations, support et coordination de projets.</p>
+          <div class="nav-mobile-actions">
+            <a class="btn btn-primary" href="#contact">Me contacter <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="btn btn-outline-light" href="assets/documents/portfolio.pdf" download><svg class="icon"><use href="#i-download"/></svg> Portfolio PDF</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-outline-light btn-sm header-cv" href="assets/documents/CV_Genest_Bantsimba.pdf" download>
+          <svg class="icon"><use href="#i-download"/></svg> CV
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="primary-nav" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ACCUEIL / HERO -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-orb hero-orb--one"></span>
+        <span class="hero-orb hero-orb--two"></span>
+        <span class="hero-grid"></span>
+        <span class="hero-grain"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow--light hero-eyebrow"><span class="eyebrow-line"></span>IT Operations &amp; Project Management</p>
+          <h1>De la maîtrise des opérations IT au <em>pilotage</em> des projets.</h1>
+          <p class="hero-lead">Ingénieur IT chez Myriad Connect et diplômé d’un MBA en Management de Projets IT, je fais le lien entre la disponibilité des services, la qualité du support et la coordination des actions.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#apropos">Découvrir mon profil <svg class="icon"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn-outline-light" href="assets/documents/portfolio.pdf" download>
+              <svg class="icon"><use href="#i-download"/></svg> Télécharger le portfolio
+            </a>
+          </div>
+
+          <ul class="hero-facts" aria-label="Repères clés">
+            <li><span>Basé à</span><strong>Dakar, Sénégal</strong></li>
+            <li><span>Expérience actuelle</span><strong>Myriad Connect</strong></li>
+            <li><span>Diplôme</span><strong>MBA Management de Projets IT</strong></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-stage" id="portrait-stage">
+            <span class="portrait-halo" aria-hidden="true"></span>
+            <figure class="portrait-card">
+              <div class="portrait-top">
+                <span>Portfolio · 2026</span>
+                <span>Dakar, SN</span>
+              </div>
+              <div class="portrait-frame">
+                <div class="portrait-monogram" aria-hidden="true">
+                  <span class="monogram-g">G</span>
+                  <span class="monogram-b">B</span>
+                  <span class="monogram-caption">Ingénieur IT · Opérations &amp; Projets</span>
+                </div>
+                <img class="portrait-photo" id="portrait-photo" alt="Portrait professionnel de Genest Bantsimba" width="640" height="800" hidden>
+                <span class="portrait-ring" aria-hidden="true"></span>
+              </div>
+              <figcaption class="portrait-caption">
+                <strong>Genest Bantsimba</strong>
+                <span>Ingénieur Ops-Support · Myriad Connect</span>
+              </figcaption>
+            </figure>
+
+            <div class="floating-card floating-card--mba" aria-hidden="true">
+              <span class="floating-icon"><svg class="icon"><use href="#i-graduation"/></svg></span>
+              <div><small>Diplômé</small><strong>MBA Management<br>de Projets IT</strong></div>
+            </div>
+            <div class="floating-card floating-card--focus" aria-hidden="true">
+              <span class="pulse-dot"></span>
+              <div><small>Terrain d’expertise</small><strong>Ops · Support · Projets</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#apropos" aria-label="Faire défiler vers la section À propos">
+        <span>Explorer</span><i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- BANDEAU DE REPÈRES -->
+    <section class="trust-strip" aria-label="Repères de parcours">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-index">01</span>
+          <strong>Myriad Connect</strong>
+          <span>Ingénieur Ops-Support · depuis 2022</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-index">02</span>
+          <strong>Huawei</strong>
+          <span>Ingénieur Cloud Computing · 2021–2022</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-index">03</span>
+          <strong>HECI</strong>
+          <span>MBA Management de Projets IT · 2023–2025</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-index">04</span>
+          <strong>CARTOPRO’S</strong>
+          <span>Badge BPMN · Université Jean Moulin Lyon 3</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / À PROPOS -->
+    <section class="section section--ivory" id="apropos">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-kicker"><span class="kicker-num">01</span><span class="kicker-label">À propos</span></div>
+          <div class="section-heading">
+            <h2>Un profil hybride, entre <em>exigence technique</em> et vision projet.</h2>
+            <p class="section-lead">Mon parcours associe l’exploitation des systèmes, le support opérationnel et la coordination technique.</p>
+          </div>
+        </header>
+
+        <div class="about-layout">
+          <div class="about-copy" data-reveal>
+            <p class="about-lead">J’interviens dans des environnements où la disponibilité des services, la qualité du traitement des incidents et la communication entre les parties prenantes sont essentielles.</p>
+            <p>Mon expérience chez <strong>Myriad Connect</strong> et <strong>Huawei</strong> m’a permis de développer une compréhension concrète des opérations IT, du diagnostic technique à la coordination des actions de résolution. Au quotidien, je cherche à rendre les incidents plus lisibles, les actions plus coordonnées et les processus plus fiables.</p>
+            <p>Mon <strong>MBA en Management de Projets IT</strong> renforce cette expérience par une approche structurée de la planification, du suivi et de l’amélioration des activités. Je souhaite aujourd’hui évoluer vers des fonctions qui combinent opérations IT, gestion de projets, amélioration des processus et coordination d’équipes.</p>
+
+            <dl class="about-facts">
+              <div>
+                <dt>Langues</dt>
+                <dd>Anglais intermédiaire — conversation technique en réunions</dd>
+              </div>
+              <div>
+                <dt>Mobilité</dt>
+                <dd>Dakar, Sénégal — mobilité internationale</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="value-card" data-reveal style="--reveal-delay: 120ms" aria-label="Carte de positionnement">
+            <span class="value-card-label">Carte de positionnement</span>
+            <h3>Trois leviers de valeur</h3>
+            <ol class="value-list">
+              <li>
+                <span class="value-num">01</span>
+                <div><strong>Fiabiliser</strong><p>Maintenir les services, traiter les incidents et analyser les causes racines.</p></div>
+              </li>
+              <li>
+                <span class="value-num">02</span>
+                <div><strong>Coordonner</strong><p>Aligner les équipes techniques, les clients et les parties prenantes autour d’actions claires.</p></div>
+              </li>
+              <li>
+                <span class="value-num">03</span>
+                <div><strong>Structurer</strong><p>Clarifier les processus, suivre les actions et installer une dynamique d’amélioration continue.</p></div>
+              </li>
+            </ol>
+            <div class="value-card-foot"><span>IT Operations</span><i aria-hidden="true"></i><span>Project Management</span></div>
+          </aside>
+        </div>
+
+        <div class="target-roles" data-reveal>
+          <div class="target-intro">
+            <span class="eyebrow">Fonctions visées</span>
+            <p>Un profil tourné vers la coordination, la fiabilité des services et le pilotage des activités IT.</p>
+          </div>
+          <ul class="role-list" aria-label="Fonctions recherchées">
+            <li>IT Project Manager</li>
+            <li>Chef de projet IT</li>
+            <li>Scrum Master</li>
+            <li>IT Operations Manager</li>
+            <li>Responsable Support &amp; Operations</li>
+            <li>Coordinateur de projets IT</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / EXPERTISES -->
+    <section class="section section--paper" id="expertises">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-kicker"><span class="kicker-num">02</span><span class="kicker-label">Expertises</span></div>
+          <div class="section-heading">
+            <h2>Quatre familles de compétences, une même logique : <em>rendre le SI plus fiable</em> et les activités plus lisibles.</h2>
+            <p class="section-lead">Des compétences opérationnelles éprouvées en production, complétées par une culture projet et processus.</p>
+          </div>
+        </header>
+
+        <div class="expertise-grid">
+          <article class="expertise-card" data-reveal>
+            <div class="expertise-top">
+              <span class="expertise-num">01</span>
+              <span class="expertise-icon"><svg class="icon"><use href="#i-server"/></svg></span>
+            </div>
+            <p class="expertise-kicker">Fiabiliser le socle technique</p>
+            <h3>IT Operations &amp; Infrastructure</h3>
+            <p class="expertise-desc">Administrer, superviser et diagnostiquer les environnements de production pour préserver la disponibilité des services.</p>
+            <ul class="chip-list" aria-label="Compétences IT Operations et Infrastructure">
+              <li>Administration Windows</li>
+              <li>Linux / RHEL</li>
+              <li>Environnements de production</li>
+              <li>Supervision</li>
+              <li>Analyse des logs</li>
+              <li>MySQL</li>
+              <li>HAProxy</li>
+              <li>rsyslog</li>
+              <li>chrony</li>
+              <li>Diagnostic technique</li>
+            </ul>
+          </article>
+
+          <article class="expertise-card" data-reveal style="--reveal-delay: 100ms">
+            <div class="expertise-top">
+              <span class="expertise-num">02</span>
+              <span class="expertise-icon"><svg class="icon"><use href="#i-itsm"/></svg></span>
+            </div>
+            <p class="expertise-kicker">Maîtriser le cycle de vie des incidents</p>
+            <h3>IT Service Management</h3>
+            <p class="expertise-desc">Traiter, suivre et documenter les incidents et problèmes, avec une exigence de qualité de service et de communication.</p>
+            <ul class="chip-list" aria-label="Compétences IT Service Management">
+              <li>Incident Management</li>
+              <li>Problem Management</li>
+              <li>Support opérationnel</li>
+              <li>Suivi des SLA</li>
+              <li>Gestion des tickets</li>
+              <li>Reporting</li>
+              <li>Amélioration continue</li>
+              <li>Coordination technique</li>
+            </ul>
+          </article>
+
+          <article class="expertise-card" data-reveal>
+            <div class="expertise-top">
+              <span class="expertise-num">03</span>
+              <span class="expertise-icon"><svg class="icon"><use href="#i-project"/></svg></span>
+            </div>
+            <p class="expertise-kicker">Faire avancer les activités avec méthode</p>
+            <h3>Project Management</h3>
+            <p class="expertise-desc">Structurer les priorités, suivre les actions et aligner les contributions autour d’objectifs et d’échéances partagés.</p>
+            <ul class="chip-list" aria-label="Compétences Project Management">
+              <li>Coordination de projets IT</li>
+              <li>Suivi des activités</li>
+              <li>Gestion des priorités</li>
+              <li>Suivi des actions</li>
+              <li>Communication avec les parties prenantes</li>
+              <li>Approche Agile</li>
+              <li>Fondamentaux Scrum</li>
+            </ul>
+          </article>
+
+          <article class="expertise-card" data-reveal style="--reveal-delay: 100ms">
+            <div class="expertise-top">
+              <span class="expertise-num">04</span>
+              <span class="expertise-icon"><svg class="icon"><use href="#i-process"/></svg></span>
+            </div>
+            <p class="expertise-kicker">Rendre les processus visibles et améliorables</p>
+            <h3>Process Management</h3>
+            <p class="expertise-desc">Cartographier les flux opérationnels, formaliser les rôles et identifier les points d’amélioration avec une lecture partagée.</p>
+            <ul class="chip-list" aria-label="Compétences Process Management">
+              <li>Cartographie des processus</li>
+              <li>BPMN</li>
+              <li>Analyse des processus métiers</li>
+              <li>Identification des axes d’amélioration</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="method-panel" data-reveal>
+          <div class="method-intro">
+            <span class="eyebrow eyebrow--light">Ma méthode de travail</span>
+            <h3>Du signal à l’amélioration, en quatre temps.</h3>
+          </div>
+          <ol class="method-steps">
+            <li><span>01</span><strong>Diagnostiquer</strong><p>Comprendre le symptôme, les logs et l’impact réel.</p></li>
+            <li><span>02</span><strong>Coordonner</strong><p>Mobiliser les bonnes équipes et clarifier les responsabilités.</p></li>
+            <li><span>03</span><strong>Structurer</strong><p>Transformer les actions en plan suivi et lisible.</p></li>
+            <li><span>04</span><strong>Améliorer</strong><p>Capitaliser, documenter et faire évoluer les pratiques.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / EXPÉRIENCES -->
+    <section class="section section--navy" id="experiences">
+      <div class="container">
+        <header class="section-head section-head--light" data-reveal>
+          <div class="section-kicker"><span class="kicker-num">03</span><span class="kicker-label">Parcours</span></div>
+          <div class="section-heading">
+            <h2>Une progression du terrain cloud et infrastructure vers les <em>opérations</em> et le pilotage.</h2>
+            <p class="section-lead">Deux expériences structurantes, complétées par un socle solide en administration systèmes, réseaux et support.</p>
+          </div>
+        </header>
+
+        <div class="experience-list">
+          <article class="experience" data-reveal>
+            <div class="experience-meta">
+              <span class="status-pill status-pill--current">Expérience actuelle</span>
+              <p class="experience-date">Depuis août 2022</p>
+              <h3>Myriad Connect</h3>
+              <p class="experience-role">Ingénieur Ops-Support</p>
+              <p class="experience-place"><svg class="icon"><use href="#i-pin"/></svg> Dakar, Sénégal · Fintech &amp; télécoms</p>
+            </div>
+            <div class="experience-body">
+              <p class="experience-summary">Assurer la disponibilité des plateformes, piloter le traitement des incidents et fluidifier la coordination entre les équipes techniques et les clients.</p>
+              <div class="experience-grid">
+                <div class="experience-item">
+                  <h4>Exploitation &amp; production</h4>
+                  <p>Administration Windows et Linux, supervision et maintien en conditions opérationnelles des services USSD et des plateformes Cellcube, Cellgate, OMA, Tango et SCE.</p>
+                </div>
+                <div class="experience-item">
+                  <h4>Incidents &amp; diagnostic</h4>
+                  <p>Gestion des incidents techniques, analyse des causes racines (RCA) et diagnostic des environnements MySQL, HAProxy et Linux.</p>
+                </div>
+                <div class="experience-item">
+                  <h4>Coordination &amp; clients</h4>
+                  <p>Coordination avec les équipes techniques, suivi des actions correctives et communication avec les clients et les équipes opérationnelles.</p>
+                </div>
+                <div class="experience-item">
+                  <h4>Reporting &amp; amélioration</h4>
+                  <p>Reporting opérationnel, suivi de production et contribution à l’amélioration des processus de support.</p>
+                </div>
+              </div>
+              <ul class="tag-row" aria-label="Environnements et outils">
+                <li>Windows</li><li>Linux</li><li>MySQL</li><li>HAProxy</li><li>Zendesk</li><li>Supervision</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience" data-reveal>
+            <div class="experience-meta">
+              <p class="experience-date">Janvier 2021 — Juin 2022</p>
+              <h3>Huawei</h3>
+              <p class="experience-role">Ingénieur Cloud Computing</p>
+              <p class="experience-place"><svg class="icon"><use href="#i-pin"/></svg> Dakar, Sénégal</p>
+            </div>
+            <div class="experience-body">
+              <p class="experience-summary">Exploitation, déploiement et maintien en condition opérationnelle d’infrastructures cloud et IaaS.</p>
+              <div class="experience-grid">
+                <div class="experience-item">
+                  <h4>Cloud &amp; IaaS</h4>
+                  <p>Maintenance des serveurs cloud, déploiement de Huawei Cloud Stack / FusionSphere IaaS et contrôles de santé des serveurs.</p>
+                </div>
+                <div class="experience-item">
+                  <h4>Mises à jour &amp; stockage</h4>
+                  <p>Mise à niveau des plateformes HCS et ManageOne, configuration de la réplication SAN.</p>
+                </div>
+                <div class="experience-item">
+                  <h4>Infrastructure &amp; réseau</h4>
+                  <p>Configuration de switches, extension de serveurs IaaS et remplacement de composants matériels.</p>
+                </div>
+                <div class="experience-item">
+                  <h4>Support &amp; exploitation</h4>
+                  <p>Ouverture et suivi de tickets, support technique et vérification de la disponibilité des équipements.</p>
+                </div>
+              </div>
+              <ul class="tag-row" aria-label="Environnements et outils">
+                <li>Huawei Cloud Stack</li><li>FusionSphere</li><li>HCS</li><li>ManageOne</li><li>SAN</li><li>Switches</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="other-experiences" data-reveal>
+          <div class="other-head">
+            <span class="eyebrow eyebrow--light">Autres expériences</span>
+            <p>Le socle opérationnel du parcours : support, systèmes et réseaux.</p>
+          </div>
+          <div class="other-grid">
+            <article class="other-item">
+              <div class="other-top"><h4>SIAD – Tampico</h4><span>Mai 2019 — Mai 2022</span></div>
+              <p class="other-role">Administrateur systèmes et réseaux · prestataire</p>
+              <p>Administration Windows et réseau, maintenance informatique, configuration de serveurs et extension d’un réseau local.</p>
+            </article>
+            <article class="other-item">
+              <div class="other-top"><h4>Majorel Afrique</h4><span>Mai 2020 — Janvier 2021</span></div>
+              <p class="other-role">Senior Agent PayPal France · Support principal</p>
+              <p>Accompagnement des agents, analyse des performances et remontée des bugs identifiés par les clients.</p>
+            </article>
+            <article class="other-item">
+              <div class="other-top"><h4>Service Technique Amazon.fr</h4><span>Oct. 2018 — Mai 2020</span></div>
+              <p class="other-role">Talk To an Expert (TTE)</p>
+              <p>Support technique niveau 1 des équipements électroniques et informatiques vendus et expédiés par Amazon.</p>
+            </article>
+            <article class="other-item">
+              <div class="other-top"><h4>INTELLECT</h4><span>Avril — Août 2017</span></div>
+              <p class="other-role">Conseiller technique SFR ADSL</p>
+              <p>Rétablissement des lignes des abonnés et accompagnement sur les services voix, données et TV.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / PROJETS & RÉALISATIONS -->
+    <section class="section section--projects" id="projets">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-kicker"><span class="kicker-num">04</span><span class="kicker-label">Projets &amp; Réalisations</span></div>
+          <div class="section-heading">
+            <h2>Trois réalisations, trois façons de créer de la valeur : <em>piloter</em>, stabiliser, structurer.</h2>
+            <p class="section-lead">Des projets ancrés dans les opérations IT, présentés avec le même souci de clarté : objectif, démarche, compétences et valeur apportée.</p>
+          </div>
+        </header>
+
+        <!-- PROJET 01 -->
+        <article class="project-card" data-reveal aria-labelledby="projet-1-titre">
+          <div class="project-visual project-visual--sla">
+            <div class="mock-window" role="img" aria-label="Aperçu conceptuel d’une interface de reporting SLA Zendesk comprenant un rapport mensuel, un rapport hebdomadaire et une analyse qualité des tickets. Visuel sans données réelles.">
+              <div class="mock-topbar">
+                <span class="mock-dots"><i></i><i></i><i></i></span>
+                <span class="mock-path">sla-insights / reporting</span>
+                <span class="mock-badge">CONCEPT</span>
+              </div>
+              <div class="mock-body">
+                <aside class="mock-side" aria-hidden="true">
+                  <span class="mock-logo">S</span>
+                  <span class="mock-side-icon is-active"></span>
+                  <span class="mock-side-icon"></span>
+                  <span class="mock-side-icon"></span>
+                  <span class="mock-side-icon"></span>
+                </aside>
+                <div class="mock-main">
+                  <div class="mock-head">
+                    <div><small>PILOTAGE SUPPORT</small><strong>Reporting SLA — Zendesk</strong></div>
+                    <span class="mock-live"><i></i>En conception</span>
+                  </div>
+                  <div class="mock-tabs" aria-hidden="true">
+                    <span class="is-active">SLA mensuel</span>
+                    <span>SLA hebdomadaire</span>
+                    <span>Qualité des tickets</span>
+                  </div>
+                  <div class="mock-grid">
+                    <div class="mock-chart-card">
+                      <div class="mock-card-head"><span>Vision mensuelle</span><i></i></div>
+                      <svg viewBox="0 0 300 120" class="mock-chart" aria-hidden="true">
+                        <defs>
+                          <linearGradient id="slaArea" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#2ED3C3" stop-opacity=".38"/>
+                            <stop offset="100%" stop-color="#2ED3C3" stop-opacity="0"/>
+                          </linearGradient>
+                        </defs>
+                        <g class="chart-gridlines"><path d="M0 20H300M0 50H300M0 80H300M0 110H300"/></g>
+                        <path class="chart-area" d="M0 92 C30 88 42 72 68 76 S112 58 140 64 S180 36 208 46 S258 28 300 18 V120 H0 Z" fill="url(#slaArea)"/>
+                        <path class="chart-line" d="M0 92 C30 88 42 72 68 76 S112 58 140 64 S180 36 208 46 S258 28 300 18"/>
+                        <path class="chart-line chart-line--soft" d="M0 102 C40 98 60 94 92 96 S150 84 180 88 S250 74 300 70"/>
+                        <g class="chart-dots"><circle cx="68" cy="76" r="4"/><circle cx="140" cy="64" r="4"/><circle cx="208" cy="46" r="4"/><circle cx="300" cy="18" r="4"/></g>
+                      </svg>
+                      <div class="mock-axis"><span>S1</span><span>S2</span><span>S3</span><span>S4</span></div>
+                      <div class="mock-legend"><span><i class="dot dot--teal"></i>SLA respectés</span><span><i class="dot dot--muted"></i>À surveiller</span></div>
+                    </div>
+                    <div class="mock-col">
+                      <div class="mock-mini-card">
+                        <div class="mock-card-head"><span>Qualité des tickets</span><i></i></div>
+                        <div class="mock-ring-row">
+                          <div class="mock-ring" aria-hidden="true"><span></span></div>
+                          <ul class="mock-checks" aria-hidden="true">
+                            <li><i></i>Informations complètes</li>
+                            <li><i></i>Champs manquants</li>
+                            <li><i></i>Délai de prise en charge</li>
+                          </ul>
+                        </div>
+                      </div>
+                      <div class="mock-mini-card">
+                        <div class="mock-card-head"><span>Tendances par agent</span><i></i></div>
+                        <div class="mock-bars" aria-hidden="true">
+                          <span style="--w: 82%"></span><span style="--w: 64%"></span><span style="--w: 74%"></span><span style="--w: 52%"></span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mock-foot"><span><i class="dot dot--teal"></i>3 rapports complémentaires</span><span>Mensuel · Hebdomadaire · Qualité</span></div>
+                </div>
+              </div>
+            </div>
+            <p class="visual-caption visual-caption--dark"><span>Aperçu conceptuel</span> — interface en cours de conception, sans données réelles.</p>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-index">Projet 01</span>
+              <span class="status-pill status-pill--progress">En conception</span>
+            </div>
+            <h3 id="projet-1-titre">Automatisation du reporting SLA Zendesk</h3>
+            <p class="project-sub">Mieux piloter le support grâce à une lecture claire des SLA et de la qualité des tickets.</p>
+
+            <div class="project-block">
+              <h4>Objectif</h4>
+              <p>Donner aux équipes support une vision fiable et régulière de la performance SLA, sans consolidation manuelle, et transformer les écarts constatés en actions d’amélioration.</p>
+            </div>
+
+            <div class="project-block">
+              <h4>Trois rapports, un même système de pilotage</h4>
+              <ul class="project-list">
+                <li><strong>Rapport SLA mensuel</strong> — vision consolidée des tendances et des écarts.</li>
+                <li><strong>Rapport SLA hebdomadaire</strong> — suivi opérationnel rapproché pour réagir plus vite.</li>
+                <li><strong>Analyse qualité des tickets</strong> — repérage des informations manquantes et suivi des tendances par agent.</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Compétences mobilisées</h4>
+              <ul class="chip-list chip-list--sm">
+                <li>Reporting</li><li>Suivi des SLA</li><li>Gestion des tickets</li><li>Zendesk</li><li>Amélioration continue</li><li>Coordination technique</li>
+              </ul>
+            </div>
+
+            <div class="project-value">
+              <span>Valeur apportée</span>
+              <p>Un pilotage plus proactif : objectiver les tendances, mettre en évidence les informations manquantes et orienter les recommandations d’amélioration du support.</p>
+            </div>
+            <p class="project-note">Initiative en cours de conception : les trois rapports ne sont pas présentés comme déployés ou pleinement opérationnels.</p>
+          </div>
+        </article>
+
+        <!-- PROJET 02 -->
+        <article class="project-card project-card--reverse" data-reveal aria-labelledby="projet-2-titre">
+          <div class="project-visual project-visual--ops">
+            <div class="ops-window" role="img" aria-label="Schéma méthodologique de gestion d’incident : détecter, qualifier, diagnostiquer, coordonner, capitaliser, autour des environnements Linux, MySQL, HAProxy, logs et supervision. Schéma anonymisé.">
+              <div class="mock-topbar mock-topbar--light">
+                <span class="mock-dots"><i></i><i></i><i></i></span>
+                <span class="mock-path">ops / incident management</span>
+                <span class="mock-badge">SCHÉMA</span>
+              </div>
+              <div class="ops-body">
+                <ol class="ops-steps" aria-hidden="true">
+                  <li><span>01</span><div><strong>Détecter</strong><small>Alerte, ticket, signal utilisateur</small></div></li>
+                  <li><span>02</span><div><strong>Qualifier</strong><small>Impact, périmètre, criticité</small></div></li>
+                  <li><span>03</span><div><strong>Diagnostiquer</strong><small>Logs, métriques, dépendances</small></div></li>
+                  <li><span>04</span><div><strong>Coordonner</strong><small>Actions correctives et communication</small></div></li>
+                  <li><span>05</span><div><strong>Capitaliser</strong><small>Cause racine et suivi</small></div></li>
+                </ol>
+                <div class="ops-map" aria-hidden="true">
+                  <svg viewBox="0 0 520 270" role="presentation">
+                    <defs>
+                      <radialGradient id="opsCore" cx="50%" cy="42%" r="68%">
+                        <stop offset="0%" stop-color="#45E0D0"/>
+                        <stop offset="100%" stop-color="#0C8F86"/>
+                      </radialGradient>
+                      <filter id="opsGlow" x="-80%" y="-80%" width="260%" height="260%">
+                        <feGaussianBlur stdDeviation="11" result="b"/>
+                        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                      </filter>
+                    </defs>
+                    <circle cx="260" cy="140" r="112" class="ops-orbit"/>
+                    <circle cx="260" cy="140" r="78" class="ops-orbit ops-orbit--inner"/>
+                    <g class="ops-links">
+                      <path d="M116 52 L226 114"/><path d="M260 42 L260 94"/><path d="M404 52 L294 114"/><path d="M118 220 L226 168"/><path d="M390 220 L294 168"/>
+                    </g>
+                    <g class="ops-sat">
+                      <rect x="14" y="28" width="104" height="44" rx="10"/><text x="66" y="47">Logs</text><text x="66" y="62" class="ops-sat-sub">rsyslog</text>
+                      <rect x="212" y="6" width="96" height="36" rx="10"/><text x="260" y="29">Supervision</text>
+                      <rect x="402" y="28" width="104" height="44" rx="10"/><text x="454" y="47">HAProxy</text><text x="454" y="62" class="ops-sat-sub">Flux &amp; répartition</text>
+                      <rect x="16" y="204" width="104" height="44" rx="10"/><text x="68" y="223">MySQL</text><text x="68" y="238" class="ops-sat-sub">Données</text>
+                      <rect x="390" y="204" width="112" height="44" rx="10"/><text x="446" y="223">Linux</text><text x="446" y="238" class="ops-sat-sub">Système</text>
+                    </g>
+                    <circle cx="260" cy="140" r="62" class="ops-core-halo"/>
+                    <circle cx="260" cy="140" r="46" fill="url(#opsCore)" filter="url(#opsGlow)"/>
+                    <text x="260" y="136" class="ops-core-title">SERVICE</text>
+                    <text x="260" y="153" class="ops-core-sub">USSD · Prod</text>
+                    <g class="ops-pulse"><circle cx="260" cy="140" r="46"/><circle cx="260" cy="140" r="46"/></g>
+                  </svg>
+                  <span class="ops-map-tag">Schéma anonymisé</span>
+                </div>
+              </div>
+            </div>
+            <p class="visual-caption visual-caption--dark"><span>Schéma méthodologique</span> — lecture des incidents de production, sans données client.</p>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-index">Projet 02</span>
+              <span class="status-pill status-pill--field">Retour d’expérience</span>
+            </div>
+            <h3 id="projet-2-titre">Production IT &amp; Incident Management</h3>
+            <p class="project-sub">Diagnostiquer vite, comprendre la cause racine et coordonner la résolution.</p>
+
+            <div class="project-block">
+              <h4>Ce que cette expérience m’a appris à faire</h4>
+              <ul class="project-list">
+                <li><strong>Diagnostiquer</strong> les incidents de production à partir des journaux et des métriques.</li>
+                <li><strong>Suivre</strong> les plateformes télécoms et fintech sensibles : USSD, Cellcube, Cellgate, OMA, Tango et SCE.</li>
+                <li><strong>Identifier</strong> les causes racines et coordonner les actions correctives avec les équipes techniques.</li>
+                <li><strong>Surveiller</strong> la disponibilité des services et documenter les actions engagées.</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Compétences mobilisées</h4>
+              <ul class="chip-list chip-list--sm">
+                <li>Incident Management</li><li>Problem Management</li><li>Analyse des logs</li><li>Supervision</li><li>MySQL</li><li>HAProxy</li><li>Linux</li><li>Coordination technique</li>
+              </ul>
+            </div>
+
+            <div class="project-value">
+              <span>Valeur apportée</span>
+              <p>Réduire l’impact des incidents, sécuriser le retour à la normale et transformer chaque événement en apprentissage opérationnel.</p>
+            </div>
+            <p class="project-note">Compétence issue de l’expérience chez Myriad Connect — exemples anonymisés, sans donnée client.</p>
+          </div>
+        </article>
+
+        <!-- PROJET 03 -->
+        <article class="project-card" data-reveal aria-labelledby="projet-3-titre">
+          <div class="project-visual project-visual--bpmn">
+            <div class="bpmn-board">
+              <div class="bpmn-head">
+                <div><small>EXEMPLE PÉDAGOGIQUE</small><strong>Traitement d’une demande support</strong></div>
+                <span class="bpmn-chip">BPMN 2.0</span>
+              </div>
+              <div class="bpmn-scroll" tabindex="0" role="img" aria-label="Diagramme BPMN pédagogique d’un processus de traitement de demande support : réception, qualification, contrôle de complétude, diagnostic et clôture, avec une boucle de retour pour les dossiers incomplets. Faites défiler horizontalement si nécessaire.">
+              <svg viewBox="0 0 560 330" class="bpmn-svg" aria-hidden="true">
+                <defs>
+                  <marker id="bpmnArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0 10 5 0 10Z" fill="#19364E"/>
+                  </marker>
+                  <marker id="bpmnArrowLoop" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0 10 5 0 10Z" fill="#B27A1E"/>
+                  </marker>
+                </defs>
+                <!-- Départ -->
+                <circle cx="36" cy="100" r="13" class="bpmn-event"/>
+                <text x="36" y="137" class="bpmn-label bpmn-label--center">Demande</text>
+                <path d="M49 100 H70" class="bpmn-flow" marker-end="url(#bpmnArrow)"/>
+                <!-- Réception -->
+                <rect x="74" y="76" width="96" height="48" rx="12" class="bpmn-task"/>
+                <text x="122" y="97" class="bpmn-label bpmn-label--center">Réception</text>
+                <text x="122" y="112" class="bpmn-sub bpmn-sub--center">&amp; enregistrement</text>
+                <path d="M170 100 H192" class="bpmn-flow" marker-end="url(#bpmnArrow)"/>
+                <!-- Qualification -->
+                <rect x="196" y="76" width="98" height="48" rx="12" class="bpmn-task"/>
+                <text x="245" y="105" class="bpmn-label bpmn-label--center">Qualification</text>
+                <path d="M294 100 H312" class="bpmn-flow" marker-end="url(#bpmnArrow)"/>
+                <!-- Passerelle -->
+                <path d="M344 68 L380 100 L344 132 L308 100 Z" class="bpmn-gateway"/>
+                <text x="344" y="104" class="bpmn-gateway-mark">Complet ?</text>
+                <!-- Oui -->
+                <path d="M380 100 H406" class="bpmn-flow" marker-end="url(#bpmnArrow)"/>
+                <text x="391" y="91" class="bpmn-branch">Oui</text>
+                <rect x="410" y="76" width="92" height="48" rx="12" class="bpmn-task bpmn-task--accent"/>
+                <text x="456" y="97" class="bpmn-label bpmn-label--center">Diagnostic</text>
+                <text x="456" y="112" class="bpmn-sub bpmn-sub--center">&amp; résolution</text>
+                <path d="M502 100 H520" class="bpmn-flow" marker-end="url(#bpmnArrow)"/>
+                <!-- Fin -->
+                <circle cx="536" cy="100" r="14" class="bpmn-end"/>
+                <circle cx="536" cy="100" r="8" class="bpmn-end-inner"/>
+                <text x="536" y="137" class="bpmn-label bpmn-label--center">Clôture</text>
+                <!-- Non : boucle de retour -->
+                <path d="M344 132 V214 H300" class="bpmn-flow bpmn-flow--loop" marker-end="url(#bpmnArrowLoop)"/>
+                <text x="354" y="176" class="bpmn-branch">Non</text>
+                <rect x="200" y="190" width="96" height="48" rx="12" class="bpmn-task bpmn-task--soft"/>
+                <text x="248" y="211" class="bpmn-label bpmn-label--center">Compléter</text>
+                <text x="248" y="226" class="bpmn-sub bpmn-sub--center">le dossier</text>
+                <path d="M200 214 H118 V130" class="bpmn-flow bpmn-flow--loop" marker-end="url(#bpmnArrowLoop)"/>
+                <!-- Annotation -->
+                <path d="M72 248 H176" class="bpmn-annot-line"/>
+                <text x="72" y="266" class="bpmn-annot">Boucle de retour</text>
+                <text x="72" y="282" class="bpmn-sub">avant diagnostic</text>
+                <text x="448" y="266" class="bpmn-annot">Point de contrôle</text>
+                <text x="448" y="282" class="bpmn-sub">et de traçabilité</text>
+                <!-- Légende -->
+                <circle cx="24" cy="308" r="5" class="bpmn-legend-event"/><text x="35" y="312" class="bpmn-legend-text">Événement</text>
+                <rect x="122" y="302" width="16" height="12" rx="3" class="bpmn-legend-task"/><text x="144" y="312" class="bpmn-legend-text">Activité</text>
+                <path d="M226 303 L234 308 L226 313 L218 308 Z" class="bpmn-legend-gate"/><text x="241" y="312" class="bpmn-legend-text">Passerelle</text>
+                <path d="M330 308 H356" class="bpmn-flow" marker-end="url(#bpmnArrow)"/><text x="364" y="312" class="bpmn-legend-text">Flux</text>
+              </svg>
+              </div>
+              <p class="bpmn-scroll-hint">Glissez pour explorer le diagramme →</p>
+              <p class="bpmn-caption">Lecture : une demande incomplète déclenche une boucle de retour avant le diagnostic.</p>
+            </div>
+            <p class="visual-caption"><span>Exemple pédagogique anonymisé</span> — aucun processus interne n’est exposé.</p>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-index">Projet 03</span>
+              <span class="status-pill status-pill--learning">Travaux pédagogiques</span>
+            </div>
+            <h3 id="projet-3-titre">Process Management &amp; BPMN</h3>
+            <p class="project-sub">Rendre un processus visible, compréhensible et améliorable.</p>
+
+            <div class="project-block">
+              <h4>Objectif</h4>
+              <p>M’approprier une méthode de cartographie pour représenter les processus métiers, clarifier les flux et identifier les points d’amélioration.</p>
+            </div>
+
+            <div class="project-block">
+              <h4>Démarche</h4>
+              <ul class="project-list">
+                <li><strong>Comprendre</strong> le processus, ses acteurs et ses règles de gestion.</li>
+                <li><strong>Modéliser</strong> les flux en BPMN : événements, activités, passerelles et rôles.</li>
+                <li><strong>Analyser</strong> les ruptures, les boucles et les points de contrôle.</li>
+                <li><strong>Proposer</strong> des axes de simplification et de suivi.</li>
+              </ul>
+            </div>
+
+            <div class="project-block">
+              <h4>Compétences mobilisées</h4>
+              <ul class="chip-list chip-list--sm">
+                <li>Cartographie des processus</li><li>BPMN</li><li>Analyse des processus métiers</li><li>Structuration des flux opérationnels</li><li>Amélioration continue</li>
+              </ul>
+            </div>
+
+            <div class="project-value">
+              <span>Valeur apportée</span>
+              <p>Une lecture partagée du processus, utile à la formalisation des rôles, à la montée en compétences des équipes et à la priorisation des améliorations.</p>
+            </div>
+            <p class="project-note">Travaux adossés au badge BPMN CARTOPRO’S — Université Jean Moulin Lyon 3. Exemples pédagogiques uniquement.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 / FORMATION & CERTIFICATIONS -->
+    <section class="section section--paper" id="formation">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-kicker"><span class="kicker-num">05</span><span class="kicker-label">Formation &amp; Certifications</span></div>
+          <div class="section-heading">
+            <h2>Des acquis structurés pour passer de l’exécution au <em>pilotage</em>.</h2>
+            <p class="section-lead">Un MBA, une formation à la cartographie BPMN et une formation Agile : trois briques complémentaires pour relier technologies, processus et management.</p>
+          </div>
+        </header>
+
+        <div class="education-grid">
+          <article class="edu-card edu-card--feature" data-reveal>
+            <div class="edu-card-top">
+              <span class="edu-icon"><svg class="icon"><use href="#i-graduation"/></svg></span>
+              <span class="edu-tag edu-tag--dark">Diplôme · 2023 — 2025</span>
+            </div>
+            <div class="edu-feature-body">
+              <span class="edu-school">HECI</span>
+              <h3>MBA en Management de Projets IT</h3>
+              <p>Formation en management et pilotage de projets informatiques. Elle structure aujourd’hui ma lecture des projets, des risques et des parties prenantes, et renforce ma capacité à faire le lien entre le terrain technique et les objectifs d’ensemble.</p>
+            </div>
+            <div class="edu-feature-foot">
+              <span>Management</span><i></i><span>Pilotage de projets IT</span><i></i><span>Leadership</span>
+            </div>
+          </article>
+
+          <div class="edu-stack">
+            <article class="edu-card edu-card--light" data-reveal style="--reveal-delay: 100ms">
+              <div class="edu-card-top">
+                <span class="edu-icon edu-icon--light"><svg class="icon"><use href="#i-badge"/></svg></span>
+                <span class="edu-tag">Badge de réussite</span>
+              </div>
+              <h3>Introduction à la cartographie des processus métiers avec BPMN</h3>
+              <p class="edu-school-line">CARTOPRO’S — Université Jean Moulin Lyon 3</p>
+              <p>Comprendre, modéliser et analyser les processus métiers pour identifier les axes d’amélioration et structurer les flux opérationnels.</p>
+            </article>
+
+            <article class="edu-card edu-card--light" data-reveal style="--reveal-delay: 180ms">
+              <div class="edu-card-top">
+                <span class="edu-icon edu-icon--light"><svg class="icon"><use href="#i-itsm"/></svg></span>
+                <span class="edu-tag">Formation suivie</span>
+              </div>
+              <h3>Formation Agile</h3>
+              <p class="edu-school-line">Plateforme HP</p>
+              <p>Formation suivie via la plateforme HP, en cohérence avec l’approche Agile et les fondamentaux Scrum mobilisés dans le suivi des activités.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="academic-strip" data-reveal>
+          <div class="academic-intro">
+            <span class="eyebrow">Socle académique</span>
+            <p>Les fondations techniques du parcours.</p>
+          </div>
+          <div class="academic-list">
+            <div class="academic-item">
+              <span>2014 — 2016</span>
+              <strong>Licence en administration des systèmes et réseaux</strong>
+              <p>IPG / ISTI</p>
+            </div>
+            <div class="academic-item">
+              <span>2014 — 2016</span>
+              <strong>DTS en administration des réseaux et systèmes</strong>
+              <p>IPG / ISTI</p>
+            </div>
+            <div class="academic-item">
+              <span>2012 — 2013</span>
+              <strong>Baccalauréat F2, option électronique</strong>
+              <p>Lycée Technique Industriel Ier Mai</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="education-note" data-reveal>Les éléments présentés distinguent les diplômes, les formations suivies et le badge de réussite obtenu. Aucune certification non obtenue n’est mentionnée.</p>
+      </div>
+    </section>
+
+    <!-- 06 / CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="contact-bg" aria-hidden="true"><span></span><span></span></div>
+      <div class="container">
+        <header class="section-head section-head--light" data-reveal>
+          <div class="section-kicker"><span class="kicker-num">06</span><span class="kicker-label">Contact</span></div>
+          <div class="section-heading">
+            <h2>Parlons de vos opérations, de vos projets — <em>et de la suite</em>.</h2>
+            <p class="section-lead">Basé à Dakar et mobile à l’international, je souhaite contribuer à des équipes où la fiabilité des services et la réussite des projets avancent ensemble.</p>
+          </div>
+        </header>
+
+        <div class="contact-layout">
+          <div class="contact-primary" data-reveal>
+            <span class="eyebrow eyebrow--light">Le plus simple : un e-mail</span>
+            <a class="contact-email" href="mailto:genestbantsimba@gmail.com">
+              <span>genestbantsimba@gmail.com</span>
+              <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:genestbantsimba@gmail.com?subject=Opportunit%C3%A9%20IT%20Operations%20%2F%20Projet">Proposer un échange <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+              <button class="btn btn-ghost-light" type="button" data-copy-email="genestbantsimba@gmail.com">
+                <svg class="icon"><use href="#i-copy"/></svg> Copier l’adresse
+              </button>
+            </div>
+            <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-details" data-reveal style="--reveal-delay: 120ms">
+            <div class="contact-detail">
+              <span class="contact-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+              <div>
+                <small>Téléphone</small>
+                <a href="tel:+221708713104">+221 70 871 31 04 <span>Sénégal</span></a>
+                <a href="tel:+33745721081">+33 7 45 72 10 81 <span>France</span></a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-icon"><svg class="icon icon--fill"><use href="#i-linkedin"/></svg></span>
+              <div>
+                <small>LinkedIn</small>
+                <a href="https://www.linkedin.com/in/genest-bantsimba/" target="_blank" rel="noopener noreferrer">linkedin.com/in/genest-bantsimba <svg class="icon icon--sm"><use href="#i-external"/></svg></a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+              <div>
+                <small>Localisation</small>
+                <p>Dakar, Sénégal</p>
+                <p class="contact-detail-sub">Mobilité internationale</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-downloads" data-reveal>
+          <div class="downloads-intro">
+            <span class="eyebrow eyebrow--light">Documents</span>
+            <p>Emportez une version de mon parcours.</p>
+          </div>
+          <div class="download-actions">
+            <a class="btn btn-light" href="assets/documents/portfolio.pdf" download>
+              <svg class="icon"><use href="#i-download"/></svg> Portfolio PDF
+            </a>
+            <a class="btn btn-outline-light" href="assets/documents/CV_Genest_Bantsimba.pdf" download>
+              <svg class="icon"><use href="#i-download"/></svg> Télécharger mon CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#accueil" aria-label="Genest Bantsimba — retour à l'accueil">
+          <span class="brand-mark" aria-hidden="true">GB<span>.</span></span>
+          <span class="brand-text"><strong>Genest Bantsimba</strong><small>IT Operations &amp; Projects</small></span>
+        </a>
+        <p>Ingénieur IT — opérations, support et coordination de projets. MBA en Management de Projets IT.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigation de pied de page">
+        <span class="footer-nav-title">Explorer</span>
+        <div class="footer-nav-links">
+          <a href="#apropos">À propos</a>
+          <a href="#expertises">Expertises</a>
+          <a href="#experiences">Expériences</a>
+          <a href="#projets">Projets</a>
+          <a href="#formation">Formation</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="footer-contact">
+        <span class="footer-nav-title">Rester en contact</span>
+        <a href="mailto:genestbantsimba@gmail.com">genestbantsimba@gmail.com</a>
+        <a href="https://www.linkedin.com/in/genest-bantsimba/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon icon--sm"><use href="#i-arrow-up-right"/></svg></a>
+        <p>Dakar, Sénégal · Mobilité internationale</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Genest Bantsimba. Tous droits réservés.</p>
+      <p>Portfolio professionnel · Édition 2026</p>
+      <a class="footer-top" href="#accueil">Haut de page <svg class="icon icon--sm"><use href="#i-chevron-up"/></svg></a>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Revenir en haut de la page">
+    <svg class="icon"><use href="#i-chevron-up"/></svg>
+  </button>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>

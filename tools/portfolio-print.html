@@ -1,0 +1,1306 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio — Genest Bantsimba</title>
+  <style>
+    /* ======================================================================
+       PORTFOLIO PDF — GENEST BANTSIMBA
+       Document A4 (6 pages), généré depuis tools/portfolio-print.html
+       Polices et couleurs reprises du site (assets/css/style.css)
+       ====================================================================== */
+    @font-face {
+      font-family: "Manrope";
+      src: url("../assets/fonts/manrope-latin.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "Playfair Display";
+      src: url("../assets/fonts/playfair-display-latin.woff2") format("woff2");
+      font-style: normal;
+      font-weight: 500 700;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "Playfair Display";
+      src: url("../assets/fonts/playfair-display-italic-latin.woff2") format("woff2");
+      font-style: italic;
+      font-weight: 500 600;
+      font-display: block;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    :root {
+      --navy-950: #05111d;
+      --navy-900: #071523;
+      --navy-800: #0c2236;
+      --navy-700: #14324b;
+      --ink: #102235;
+      --body: #46586a;
+      --muted: #667686;
+      --teal: #2ed3c3;
+      --teal-strong: #0e9389;
+      --teal-deep: #0b7b73;
+      --ivory: #f5f1e8;
+      --ivory-soft: #faf8f3;
+      --line: rgba(10, 28, 46, 0.13);
+      --line-soft: rgba(10, 28, 46, 0.08);
+      --line-dark: rgba(245, 241, 232, 0.15);
+      --display: "Playfair Display", Georgia, "Times New Roman", serif;
+      --sans: "Manrope", "Segoe UI", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #1a2633;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 9.4pt;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    h1, h2, h3, h4, p, ul, ol, figure { margin: 0; }
+    ul, ol { padding: 0; list-style: none; }
+    a { color: inherit; text-decoration: none; }
+    em { font-style: italic; }
+    strong { font-weight: 700; }
+    svg { display: block; }
+
+    /* ---------- Pages ---------- */
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      overflow: hidden;
+      background: #ffffff;
+      page-break-after: always;
+      break-after: page;
+    }
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+    .page-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      padding: 13mm 16mm 10mm;
+    }
+    .page-inner > * { flex-shrink: 0; }
+    .page--ivory { background: var(--ivory); }
+    .page--light { background: #fbf9f4; }
+
+    /* ---------- En-tête de page ---------- */
+    .page-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6mm;
+      padding-bottom: 3mm;
+      margin-bottom: 6mm;
+      border-bottom: 0.3mm solid var(--line);
+    }
+    .page-head-brand {
+      display: flex;
+      align-items: center;
+      gap: 2.4mm;
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--navy-900);
+    }
+    .mini-mark {
+      display: inline-grid;
+      place-items: center;
+      width: 7.6mm;
+      height: 7.6mm;
+      flex: none;
+      border: 0.3mm solid rgba(10, 28, 46, 0.25);
+      border-radius: 50%;
+      font-family: var(--display);
+      font-size: 8pt;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.035em;
+      white-space: nowrap;
+      color: var(--navy-900);
+    }
+    .mini-mark span { color: var(--teal-strong); margin-left: 0.3mm; }
+    .page-head-brand small {
+      display: block;
+      margin-top: 0.4mm;
+      font-size: 6pt;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #7b8894;
+    }
+    .page-head-label {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--teal-strong);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* ---------- Pied de page ---------- */
+    .page-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6mm;
+      margin-top: auto;
+      padding-top: 3.2mm;
+      border-top: 0.3mm solid var(--line-soft);
+      font-size: 6.6pt;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: #86919c;
+    }
+    .page-foot span:last-child { white-space: nowrap; }
+    .page-foot--dark { border-top-color: rgba(255, 255, 255, 0.12); color: rgba(245, 241, 232, 0.42); }
+
+    /* ---------- Titres de section ---------- */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.6mm;
+      font-size: 6.9pt;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      line-height: 1.3;
+      text-transform: uppercase;
+      color: var(--teal-strong);
+    }
+    .kicker::before {
+      content: "";
+      width: 9mm;
+      height: 0.3mm;
+      background: currentColor;
+      opacity: 0.65;
+    }
+    .kicker--light { color: var(--teal); }
+    .section-title {
+      margin-top: 2.4mm;
+      font-family: var(--display);
+      font-size: 23pt;
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.022em;
+      color: var(--navy-900);
+      text-wrap: balance;
+    }
+    .section-title em { color: var(--teal-strong); font-weight: 500; }
+    .section-lead {
+      max-width: 152mm;
+      margin-top: 2.6mm;
+      font-size: 9pt;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .section-head { margin-bottom: 5mm; }
+
+    /* ---------- Composants ---------- */
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.4mm;
+    }
+    .chips li {
+      padding: 1.1mm 2.4mm;
+      border: 0.25mm solid var(--line-soft);
+      border-radius: 99mm;
+      background: rgba(10, 28, 46, 0.04);
+      font-size: 7.1pt;
+      font-weight: 600;
+      line-height: 1.25;
+      color: #263b50;
+      white-space: nowrap;
+    }
+    .chips--light li {
+      border-color: rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.04);
+      color: rgba(245, 241, 232, 0.7);
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.3mm;
+      padding: 1.1mm 2.3mm;
+      border: 0.25mm solid transparent;
+      border-radius: 99mm;
+      font-size: 6.2pt;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      line-height: 1.2;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .pill--current { color: var(--teal); border-color: rgba(76, 224, 209, 0.34); background: rgba(46, 211, 195, 0.09); }
+    .pill--current::before { content: ""; width: 1.2mm; height: 1.2mm; border-radius: 50%; background: var(--teal); }
+    .pill--progress { color: #8c5d11; border-color: rgba(190, 135, 38, 0.34); background: rgba(214, 158, 55, 0.11); }
+    .pill--field { color: #136a95; border-color: rgba(36, 132, 184, 0.3); background: rgba(58, 153, 205, 0.1); }
+    .pill--learning { color: #5a4b9e; border-color: rgba(108, 92, 184, 0.3); background: rgba(118, 101, 196, 0.1); }
+
+    /* ======================================================================
+       PAGE 1 — COUVERTURE
+       ====================================================================== */
+    .cover {
+      color: var(--ivory);
+      background: linear-gradient(135deg, #05111d 0%, #071827 46%, #0b2337 100%);
+    }
+    .cover-bg { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+    .cover-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.04) 0.3mm, transparent 0.3mm),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0.3mm, transparent 0.3mm);
+      background-size: 20mm 20mm;
+      -webkit-mask-image: linear-gradient(to bottom, #000, transparent 86%);
+      mask-image: linear-gradient(to bottom, #000, transparent 86%);
+    }
+    .cover-orb { position: absolute; border-radius: 50%; }
+    .cover-orb--one {
+      top: -50mm; right: -45mm; width: 150mm; height: 150mm;
+      background: radial-gradient(circle, rgba(46, 211, 195, 0.26) 0%, rgba(46, 211, 195, 0.07) 42%, transparent 68%);
+    }
+    .cover-orb--two {
+      bottom: -65mm; left: -45mm; width: 140mm; height: 140mm;
+      background: radial-gradient(circle, rgba(46, 117, 182, 0.3) 0%, rgba(31, 91, 150, 0.08) 45%, transparent 70%);
+    }
+    .cover-inner { padding: 14mm 16mm 11mm; }
+    .cover-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6mm;
+    }
+    .cover-brand { display: flex; align-items: center; gap: 3mm; }
+    .cover-brand .mini-mark {
+      width: 9.5mm; height: 9.5mm;
+      border-color: rgba(245, 241, 232, 0.28);
+      color: var(--ivory);
+      font-size: 11.5pt;
+    }
+    .cover-brand .mini-mark span { color: var(--teal); }
+    .cover-brand strong { display: block; font-size: 10pt; font-weight: 700; line-height: 1.2; color: var(--ivory); }
+    .cover-brand small { display: block; margin-top: 0.6mm; font-size: 6.2pt; font-weight: 700; letter-spacing: 0.17em; text-transform: uppercase; color: rgba(245, 241, 232, 0.48); }
+    .cover-edition {
+      font-size: 6.8pt; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
+      color: rgba(245, 241, 232, 0.5);
+      white-space: nowrap;
+    }
+    .cover-main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      align-items: center;
+      gap: 9mm;
+      flex: 1;
+      padding: 10mm 0 8mm;
+    }
+    .cover-eyebrow {
+      display: inline-flex; align-items: center; gap: 2.6mm;
+      font-size: 7pt; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--teal);
+    }
+    .cover-eyebrow::before { content: ""; width: 9mm; height: 0.3mm; background: currentColor; opacity: 0.75; }
+    .cover h1 {
+      margin: 6mm 0 0;
+      font-family: var(--display);
+      font-size: 39pt;
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: -0.028em;
+      color: var(--ivory);
+      text-wrap: balance;
+    }
+    .cover h1 em { color: var(--teal); font-weight: 500; }
+    .cover-lead {
+      max-width: 96mm;
+      margin-top: 6mm;
+      font-size: 10pt;
+      line-height: 1.7;
+      color: rgba(245, 241, 232, 0.7);
+    }
+    .cover-actions {
+      display: flex; flex-wrap: wrap; gap: 2.4mm; margin-top: 7mm;
+    }
+    .cover-chip {
+      display: inline-flex; align-items: center; gap: 1.8mm;
+      padding: 2mm 3.4mm;
+      border: 0.3mm solid rgba(245, 241, 232, 0.2);
+      border-radius: 1.2mm;
+      background: rgba(255, 255, 255, 0.035);
+      font-size: 7.6pt; font-weight: 700; letter-spacing: 0.02em; color: rgba(245, 241, 232, 0.88);
+    }
+    .cover-chip i { width: 1.4mm; height: 1.4mm; border-radius: 50%; background: var(--teal); flex: none; }
+    .cover-facts {
+      display: flex; flex-wrap: wrap; gap: 5mm 8mm;
+      margin-top: 9mm; padding-top: 5mm;
+      border-top: 0.3mm solid rgba(245, 241, 232, 0.15);
+    }
+    .cover-facts span { display: block; font-size: 6pt; font-weight: 800; letter-spacing: 0.17em; text-transform: uppercase; color: rgba(245, 241, 232, 0.42); }
+    .cover-facts strong { display: block; margin-top: 1mm; font-size: 8pt; font-weight: 600; color: rgba(245, 241, 232, 0.92); }
+
+    .cover-visual { position: relative; justify-self: end; width: 72mm; padding: 3mm 0 4mm; }
+    .cover-halo {
+      position: absolute; inset: 8% -14% 6% -12%; z-index: 0; border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(46, 211, 195, 0.34), rgba(46, 211, 195, 0.06) 55%, transparent 76%);
+      filter: blur(5mm);
+    }
+    .cover-card {
+      position: relative; z-index: 1;
+      padding: 3mm 3mm 4.5mm;
+      color: var(--navy-900);
+      background: linear-gradient(155deg, #faf7f0 0%, #f1ebe0 55%, #e9e1d3 100%);
+      border-radius: 38mm 38mm 3.5mm 3.5mm;
+      box-shadow: 0 7mm 16mm rgba(0, 0, 0, 0.45);
+    }
+    .cover-topline {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 4mm 4.2mm 2.6mm;
+      font-size: 5.4pt; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #64717e;
+    }
+    .cover-topline span:last-child { color: var(--teal-deep); }
+    .cover-frame {
+      position: relative; height: 79mm; overflow: hidden;
+      border-radius: 32mm 32mm 1.8mm 1.8mm;
+      background: radial-gradient(120% 90% at 72% 8%, #1b4c66 0%, #0c273e 46%, #071827 100%);
+    }
+    .cover-frame::before {
+      content: ""; position: absolute; inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.055) 0.25mm, transparent 0.25mm),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.055) 0.25mm, transparent 0.25mm);
+      background-size: 8mm 8mm;
+      -webkit-mask-image: radial-gradient(circle at 50% 48%, #000 10%, transparent 82%);
+      mask-image: radial-gradient(circle at 50% 48%, #000 10%, transparent 82%);
+    }
+    .cover-frame::after {
+      content: ""; position: absolute; inset: 2.4mm; border: 0.3mm solid rgba(245, 241, 232, 0.15);
+      border-radius: 30mm 30mm 1.2mm 1.2mm;
+    }
+    .cover-ring {
+      position: absolute; top: 44%; left: 50%; width: 68%; aspect-ratio: 1;
+      border: 0.3mm solid rgba(46, 211, 195, 0.28); border-radius: 50%;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 0 5mm rgba(46, 211, 195, 0.045), 0 0 0 10mm rgba(46, 211, 195, 0.03);
+    }
+    .cover-mono { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding-bottom: 4mm; }
+    .cover-mono .g {
+      font-family: var(--display); font-size: 76pt; font-weight: 500; line-height: 0.8;
+      letter-spacing: -0.07em; color: var(--ivory); transform: translateX(1.2mm);
+      text-shadow: 0 3mm 8mm rgba(0, 0, 0, 0.3);
+    }
+    .cover-mono .b {
+      font-family: var(--display); font-style: italic; font-size: 69pt; font-weight: 500; line-height: 0.8;
+      letter-spacing: -0.07em; color: var(--teal); transform: translate(-0.6mm, 2.5mm);
+      text-shadow: 0 3mm 8mm rgba(0, 0, 0, 0.25);
+    }
+    .cover-frame-cap {
+      position: absolute; left: 0; right: 0; bottom: 4.2mm; text-align: center;
+      font-size: 5.2pt; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
+      color: rgba(245, 241, 232, 0.58);
+    }
+    .cover-caption { padding: 3.4mm 1.5mm 0.5mm; text-align: center; }
+    .cover-caption strong { display: block; font-family: var(--display); font-size: 15.5pt; font-weight: 600; line-height: 1.1; letter-spacing: -0.012em; color: var(--navy-900); }
+    .cover-caption span { display: block; margin-top: 1mm; font-size: 6.5pt; font-weight: 600; letter-spacing: 0.03em; color: #5f6e7c; }
+    .cover-float {
+      position: absolute; z-index: 3;
+      display: flex; align-items: center; gap: 2.2mm;
+      padding: 2.2mm 2.8mm;
+      background: rgba(8, 25, 40, 0.92);
+      border: 0.3mm solid rgba(255, 255, 255, 0.16);
+      border-radius: 2.2mm;
+      box-shadow: 0 4mm 9mm rgba(0, 0, 0, 0.35);
+      color: var(--ivory);
+    }
+    .cover-float small { display: block; margin-bottom: 0.4mm; font-size: 5.2pt; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(245, 241, 232, 0.5); }
+    .cover-float strong { display: block; font-size: 7.1pt; font-weight: 700; line-height: 1.35; color: var(--ivory); }
+    .cover-float--mba { top: 22mm; right: -8mm; }
+    .cover-float--focus { bottom: 34mm; left: -9mm; }
+    .float-icon {
+      display: grid; place-items: center; width: 7mm; height: 7mm; flex: none; border-radius: 50%;
+      background: rgba(46, 211, 195, 0.13); border: 0.3mm solid rgba(46, 211, 195, 0.24); color: var(--teal);
+    }
+    .float-icon svg { width: 3.4mm; height: 3.4mm; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .pulse-dot { position: relative; width: 1.8mm; height: 1.8mm; margin: 0 1mm; flex: none; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 1.2mm rgba(46, 211, 195, 0.16); }
+    .cover-bottom {
+      display: flex; align-items: center; justify-content: space-between; gap: 6mm;
+      padding-top: 5mm; border-top: 0.3mm solid rgba(245, 241, 232, 0.15);
+    }
+    .cover-bottom-contact { display: flex; flex-wrap: wrap; gap: 2.5mm 6mm; font-size: 7.6pt; font-weight: 600; color: rgba(245, 241, 232, 0.82); }
+    .cover-bottom-contact a { display: inline-flex; align-items: center; gap: 1.6mm; }
+    .cover-bottom-contact i { width: 1.1mm; height: 1.1mm; border-radius: 50%; background: var(--teal); }
+    .cover-bottom-note { font-size: 6.2pt; font-weight: 800; letter-spacing: 0.19em; text-transform: uppercase; color: rgba(245, 241, 232, 0.4); white-space: nowrap; }
+
+    /* ======================================================================
+       PAGE 2 — PROFIL & POSITIONNEMENT
+       ====================================================================== */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.14fr) minmax(0, 0.86fr);
+      gap: 8mm;
+      align-items: start;
+    }
+    .profile-lead {
+      font-family: var(--display); font-size: 12.4pt; font-weight: 500; line-height: 1.38; letter-spacing: -0.01em;
+      color: var(--navy-900); margin-bottom: 2.8mm;
+    }
+    .profile-copy p + p { margin-top: 2.2mm; }
+    .profile-copy p:not(.profile-lead) { font-size: 8.5pt; line-height: 1.64; color: var(--body); }
+    .profile-copy strong { color: var(--navy-900); }
+    .value-panel {
+      position: relative; overflow: hidden;
+      padding: 5.8mm 5.6mm 4.4mm;
+      color: var(--ivory);
+      background: radial-gradient(80% 90% at 100% 0%, rgba(46, 211, 195, 0.18), transparent 56%),
+        linear-gradient(152deg, #071623 0%, #0b2034 55%, #0e2b43 100%);
+      border-radius: 4mm;
+    }
+    .value-panel::after { content: ""; position: absolute; inset: 2mm; border: 0.25mm solid rgba(255, 255, 255, 0.08); border-radius: 2.6mm; pointer-events: none; }
+    .value-panel > * { position: relative; z-index: 1; }
+    .value-panel-label { font-size: 6.2pt; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); }
+    .value-panel h3 { margin: 2mm 0 3.2mm; font-family: var(--display); font-size: 16pt; font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; color: var(--ivory); }
+    .value-list li { display: flex; gap: 3mm; padding: 2.8mm 0; border-top: 0.25mm solid rgba(255, 255, 255, 0.12); }
+    .value-list li > span { flex: none; padding-top: 0.6mm; font-size: 6.3pt; font-weight: 800; letter-spacing: 0.1em; color: var(--teal); }
+    .value-list strong { display: block; font-size: 9pt; font-weight: 700; color: var(--ivory); }
+    .value-list p { margin-top: 0.7mm; font-size: 7.2pt; line-height: 1.52; color: rgba(245, 241, 232, 0.64); }
+    .value-panel-foot { display: flex; align-items: center; gap: 2mm; margin-top: 1mm; padding-top: 2.8mm; border-top: 0.25mm solid rgba(255, 255, 255, 0.12); font-size: 5.8pt; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(245, 241, 232, 0.48); }
+    .value-panel-foot i { width: 1mm; height: 1mm; border-radius: 50%; background: var(--teal); }
+
+    .facts-row {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-top: 5.5mm; border-top: 0.3mm solid var(--line); border-bottom: 0.3mm solid var(--line);
+    }
+    .fact-cell { padding: 3.2mm 3.6mm 3.4mm; border-left: 0.3mm solid var(--line); }
+    .fact-cell:first-child { padding-left: 0; border-left: 0; }
+    .fact-cell:last-child { padding-right: 0; }
+    .fact-cell span { display: block; font-size: 6pt; font-weight: 800; letter-spacing: 0.17em; text-transform: uppercase; color: #7a8794; }
+    .fact-cell strong { display: block; margin-top: 1.2mm; font-size: 8pt; font-weight: 700; line-height: 1.4; color: var(--navy-800); }
+    .fact-cell small { display: block; margin-top: 0.5mm; font-size: 7pt; font-weight: 500; line-height: 1.4; color: var(--muted); }
+
+    .roles-block { margin-top: 4.6mm; }
+    .block-label { font-size: 6.4pt; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal-strong); margin-bottom: 2.2mm; }
+    .roles-block .chips li { padding: 1.4mm 3mm; font-size: 7.8pt; border-color: rgba(10, 28, 46, 0.16); background: rgba(255, 255, 255, 0.55); color: var(--navy-800); }
+
+    .method-band {
+      display: grid; grid-template-columns: 53mm minmax(0, 1fr); gap: 5mm; align-items: center;
+      margin-top: 5mm; padding: 4.6mm 5.4mm;
+      color: var(--ivory);
+      background: radial-gradient(80% 120% at 0% 0%, rgba(46, 211, 195, 0.15), transparent 55%),
+        linear-gradient(150deg, #071623 0%, #0a1e31 100%);
+      border-radius: 3.6mm;
+    }
+    .method-band h3 { margin-top: 1.8mm; font-family: var(--display); font-size: 13pt; font-weight: 500; line-height: 1.2; letter-spacing: -0.012em; color: var(--ivory); }
+    .method-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .method-steps li { padding: 0.8mm 3.2mm; border-left: 0.25mm solid rgba(255, 255, 255, 0.14); }
+    .method-steps li:first-child { padding-left: 0; border-left: 0; }
+    .method-steps li:last-child { padding-right: 0; }
+    .method-steps span { font-size: 6.2pt; font-weight: 800; letter-spacing: 0.13em; color: var(--teal); }
+    .method-steps strong { display: block; margin: 1mm 0 0.6mm; font-size: 8.2pt; font-weight: 700; color: var(--ivory); }
+    .method-steps p { font-size: 6.8pt; line-height: 1.45; color: rgba(245, 241, 232, 0.58); }
+
+    /* ======================================================================
+       PAGE 3 — EXPERTISES
+       ====================================================================== */
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4mm;
+    }
+    .expertise-card {
+      position: relative;
+      display: flex; flex-direction: column;
+      min-height: 56mm;
+      padding: 5mm 5.6mm 4.8mm;
+      background: #fcfaf6;
+      border: 0.3mm solid var(--line);
+      border-radius: 3.8mm;
+    }
+    .expertise-card::before {
+      content: ""; position: absolute; top: 0; left: 5mm; right: 5mm; height: 0.6mm;
+      background: linear-gradient(90deg, var(--teal-strong), var(--teal), transparent);
+      border-radius: 0 0 1mm 1mm;
+    }
+    .expertise-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 2.2mm; }
+    .expertise-num { font-family: var(--display); font-size: 14pt; font-style: italic; font-weight: 500; line-height: 1; color: rgba(10, 28, 46, 0.28); }
+    .expertise-icon {
+      display: grid; place-items: center; width: 8.8mm; height: 8.8mm;
+      border: 0.3mm solid rgba(46, 211, 195, 0.27); border-radius: 50%;
+      background: rgba(46, 211, 195, 0.1); color: var(--teal-strong);
+    }
+    .expertise-icon svg { width: 4mm; height: 4mm; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .expertise-kicker { margin-bottom: 1mm; font-size: 6pt; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal-strong); }
+    .expertise-card h3 { margin-bottom: 1.4mm; font-family: var(--display); font-size: 14.8pt; font-weight: 500; line-height: 1.12; letter-spacing: -0.015em; color: var(--navy-900); }
+    .expertise-desc { margin-bottom: 2.8mm; font-size: 8pt; line-height: 1.55; color: var(--body); }
+    .expertise-card .chips { margin-top: auto; }
+    .expertise-card .chips li { font-size: 6.7pt; padding: 0.9mm 2.1mm; }
+
+    /* ======================================================================
+       PAGE 4 — EXPÉRIENCES
+       ====================================================================== */
+    .experience {
+      display: grid;
+      grid-template-columns: 44mm minmax(0, 1fr);
+      gap: 5.5mm;
+      padding: 3.2mm 0 3.6mm;
+      border-top: 0.3mm solid var(--line);
+    }
+    .experience--first { border-top-color: rgba(10, 28, 46, 0.2); }
+    .experience-meta .pill { margin-bottom: 1.6mm; }
+    .experience-date { margin-bottom: 1.2mm; font-size: 6.2pt; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: #7b8894; }
+    .experience-meta h3 { margin-bottom: 0.8mm; font-family: var(--display); font-size: 20pt; font-weight: 500; line-height: 1.04; letter-spacing: -0.02em; color: var(--navy-900); }
+    .experience-role { margin-bottom: 1.2mm; font-size: 8.4pt; font-weight: 700; letter-spacing: 0.01em; color: var(--teal-strong); }
+    .experience-place { font-size: 6.9pt; line-height: 1.45; color: #7b8894; }
+    .experience-summary {
+      font-family: var(--display); font-size: 10.5pt; font-weight: 500; line-height: 1.38; letter-spacing: -0.006em;
+      color: var(--navy-900); margin-bottom: 2.4mm; max-width: 124mm;
+    }
+    .experience-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.4mm 5mm; }
+    .experience-item h4 {
+      display: flex; align-items: center; gap: 1.6mm; margin-bottom: 0.8mm;
+      font-size: 6pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-strong);
+    }
+    .experience-item h4::before { content: ""; width: 2.6mm; height: 0.3mm; background: currentColor; opacity: 0.65; }
+    .experience-item p { font-size: 7.5pt; line-height: 1.52; color: var(--body); }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 1.1mm; margin-top: 2.2mm; }
+    .tag-row li {
+      padding: 0.8mm 2mm; border: 0.25mm solid var(--line); border-radius: 1mm;
+      background: rgba(10, 28, 46, 0.035); font-size: 6.3pt; font-weight: 600; line-height: 1.3; color: #516374;
+    }
+
+    .other-experiences { margin-top: 3.2mm; padding-top: 3mm; border-top: 0.3mm solid var(--line); }
+    .other-head { display: flex; align-items: baseline; justify-content: space-between; gap: 5mm; margin-bottom: 2mm; }
+    .other-head .block-label { margin-bottom: 0; }
+    .other-head span:last-child { font-size: 6.8pt; color: var(--muted); }
+    .other-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2mm; }
+    .other-item { padding: 2.6mm 3.2mm; background: rgba(10, 28, 46, 0.035); border: 0.25mm solid var(--line-soft); border-radius: 2.6mm; }
+    .other-top { display: flex; align-items: baseline; justify-content: space-between; gap: 3mm; }
+    .other-top h4 { font-size: 8.2pt; font-weight: 700; letter-spacing: 0.01em; color: var(--navy-900); }
+    .other-top span { flex: none; font-size: 5.7pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8a95a0; white-space: nowrap; }
+    .other-role { margin: 0.6mm 0 0.9mm; font-size: 6.9pt; font-weight: 600; line-height: 1.38; color: var(--teal-deep); }
+    .other-item p:last-child { font-size: 7.1pt; line-height: 1.48; color: var(--body); }
+
+    /* ======================================================================
+       PAGE 5 — PROJETS & RÉALISATIONS
+       ====================================================================== */
+    .project-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 41mm minmax(0, 1fr);
+      flex: none;
+      overflow: hidden;
+      margin-top: 3mm;
+      background: #ffffff;
+      border: 0.3mm solid var(--line);
+      border-radius: 3.6mm;
+      box-shadow: 0 2mm 6mm rgba(9, 26, 43, 0.05);
+    }
+    .project-card:first-of-type { margin-top: 0; }
+    .project-side {
+      position: relative; overflow: hidden;
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 4.4mm 4mm 4mm;
+      color: var(--ivory);
+      background: radial-gradient(90% 65% at 20% 0%, rgba(46, 211, 195, 0.22), transparent 60%),
+        linear-gradient(155deg, #06131f 0%, #0a1f33 55%, #0e2b43 100%);
+    }
+    .project-side::before {
+      content: ""; position: absolute; inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.04) 0.25mm, transparent 0.25mm),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0.25mm, transparent 0.25mm);
+      background-size: 8mm 8mm;
+      -webkit-mask-image: radial-gradient(circle at 30% 20%, #000, transparent 80%);
+      mask-image: radial-gradient(circle at 30% 20%, #000, transparent 80%);
+    }
+    .project-side > * { position: relative; z-index: 1; }
+    .project-index { font-size: 6.2pt; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); }
+    .project-side-title { margin-top: 2.4mm; font-family: var(--display); font-size: 15pt; font-weight: 500; line-height: 1.1; letter-spacing: -0.015em; color: var(--ivory); }
+    .project-side-foot { display: flex; flex-direction: column; gap: 1.2mm; align-items: flex-start; }
+    .project-side .pill { font-size: 5.4pt; letter-spacing: 0.05em; padding: 1mm 1.9mm; }
+    .project-side .pill--progress { color: #f0c878; border-color: rgba(240, 200, 120, 0.3); background: rgba(240, 200, 120, 0.09); }
+    .project-side .pill--field { color: #9cd6f5; border-color: rgba(65, 144, 208, 0.36); background: rgba(65, 144, 208, 0.12); }
+    .project-side .pill--learning { color: #c9bdf5; border-color: rgba(138, 121, 214, 0.36); background: rgba(138, 121, 214, 0.12); }
+    .project-side small { font-size: 5.8pt; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(245, 241, 232, 0.46); }
+    .project-body { padding: 3.5mm 5.4mm 3.3mm; min-width: 0; }
+    .project-body h3 { font-family: var(--display); font-size: 15pt; font-weight: 500; line-height: 1.08; letter-spacing: -0.018em; color: var(--navy-900); }
+    .project-sub { margin-top: 0.8mm; font-size: 7.9pt; line-height: 1.42; color: #4f6173; }
+    .project-cols { display: grid; grid-template-columns: minmax(0, 1.14fr) minmax(0, 0.86fr); gap: 5mm; margin-top: 2.4mm; }
+    .project-block h4 { margin-bottom: 0.8mm; font-size: 5.9pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal-strong); }
+    .project-block p { font-size: 7.3pt; line-height: 1.5; color: var(--body); }
+    .project-list { display: grid; gap: 0.7mm; }
+    .project-list li { position: relative; padding-left: 2.8mm; font-size: 7.3pt; line-height: 1.48; color: var(--body); }
+    .project-list li::before { content: ""; position: absolute; top: 0.62em; left: 0.4mm; width: 0.9mm; height: 0.9mm; border-radius: 50%; background: var(--teal-strong); }
+    .project-list strong { color: var(--navy-900); }
+    .project-body .chips { margin-top: 0.2mm; gap: 1.1mm; }
+    .project-body .chips li { font-size: 6.2pt; padding: 0.8mm 1.9mm; }
+    .project-value-line {
+      display: flex; align-items: flex-start; gap: 2.4mm;
+      margin-top: 2.2mm; padding: 1.7mm 2.8mm;
+      border-left: 0.6mm solid var(--teal-strong);
+      border-radius: 0 2mm 2mm 0;
+      background: linear-gradient(135deg, rgba(46, 211, 195, 0.13), rgba(46, 211, 195, 0.035));
+    }
+    .project-value-line span { flex: none; padding-top: 0.4mm; font-size: 5.7pt; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: var(--teal-deep); white-space: nowrap; }
+    .project-value-line p { font-size: 7.1pt; font-weight: 500; line-height: 1.42; color: #233a50; }
+    .project-note { margin-top: 1.4mm; font-size: 6.3pt; font-style: italic; line-height: 1.4; color: #7b8792; }
+
+    /* ======================================================================
+       PAGE 6 — FORMATION & CONTACT
+       ====================================================================== */
+    .edu-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 4.5mm; align-items: stretch; }
+    .edu-feature {
+      position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 5.2mm 5.6mm 4.6mm; color: var(--ivory);
+      background: radial-gradient(80% 85% at 96% 0%, rgba(46, 211, 195, 0.18), transparent 55%),
+        linear-gradient(150deg, #071623 0%, #0b2135 55%, #0d2a41 100%);
+      border-radius: 3.8mm;
+    }
+    .edu-feature::after { content: ""; position: absolute; right: -20mm; bottom: -30mm; width: 70mm; height: 70mm; border: 0.3mm solid rgba(46, 211, 195, 0.17); border-radius: 50%; box-shadow: 0 0 0 7mm rgba(46, 211, 195, 0.03), 0 0 0 14mm rgba(46, 211, 195, 0.02); }
+    .edu-feature > * { position: relative; z-index: 1; }
+    .edu-top { display: flex; align-items: center; justify-content: space-between; gap: 3mm; margin-bottom: 3.4mm; }
+    .edu-icon { display: grid; place-items: center; width: 9.5mm; height: 9.5mm; flex: none; border-radius: 50%; background: rgba(46, 211, 195, 0.12); border: 0.3mm solid rgba(76, 224, 209, 0.26); color: var(--teal); }
+    .edu-icon--light { background: rgba(46, 211, 195, 0.1); border-color: rgba(14, 147, 137, 0.22); color: var(--teal-strong); }
+    .edu-icon svg { width: 4.3mm; height: 4.3mm; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .edu-tag { padding: 1.2mm 2.4mm; border: 0.25mm solid rgba(46, 211, 195, 0.3); border-radius: 99mm; background: rgba(46, 211, 195, 0.08); font-size: 5.9pt; font-weight: 800; letter-spacing: 0.11em; line-height: 1.2; text-transform: uppercase; color: var(--teal); white-space: nowrap; }
+    .edu-tag--light { border-color: rgba(10, 28, 46, 0.14); background: rgba(10, 28, 46, 0.035); color: #596979; }
+    .edu-school { display: block; margin-bottom: 2mm; font-size: 6.6pt; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); }
+    .edu-feature h3 { margin-bottom: 2.4mm; font-family: var(--display); font-size: 20pt; font-weight: 500; line-height: 1.07; letter-spacing: -0.02em; color: var(--ivory); }
+    .edu-feature p { font-size: 8pt; line-height: 1.62; color: rgba(245, 241, 232, 0.68); }
+    .edu-feature-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 1.6mm 2mm; margin-top: 4mm; padding-top: 3mm; border-top: 0.25mm solid rgba(255, 255, 255, 0.13); font-size: 6pt; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: rgba(245, 241, 232, 0.5); }
+    .edu-feature-foot i { width: 1mm; height: 1mm; border-radius: 50%; background: var(--teal); }
+    .edu-stack { display: flex; flex-direction: column; gap: 3.4mm; min-width: 0; }
+    .edu-light { flex: 1; display: flex; flex-direction: column; padding: 3.8mm 4.8mm; background: #fcfaf6; border: 0.3mm solid var(--line); border-radius: 3.8mm; }
+    .edu-light .edu-top { margin-bottom: 2.4mm; }
+    .edu-light .edu-icon { width: 8.4mm; height: 8.4mm; }
+    .edu-light h3 { margin-bottom: 1mm; font-family: var(--display); font-size: 12pt; font-weight: 500; line-height: 1.18; letter-spacing: -0.012em; color: var(--navy-900); }
+    .edu-school-line { margin-bottom: 1.4mm; font-size: 7.1pt; font-weight: 700; line-height: 1.4; color: var(--teal-deep); }
+    .edu-light > p:last-child { font-size: 7.6pt; line-height: 1.52; color: var(--body); }
+
+    .academic-strip {
+      display: grid; grid-template-columns: 31mm minmax(0, 1fr); gap: 5mm; align-items: start;
+      margin-top: 3.6mm; padding-top: 3mm; border-top: 0.3mm solid var(--line);
+    }
+    .academic-strip .block-label { margin-bottom: 0; }
+    .academic-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4mm; }
+    .academic-item { padding-left: 3.2mm; border-left: 0.3mm solid var(--line); }
+    .academic-item span { display: block; margin-bottom: 1.2mm; font-size: 6.2pt; font-weight: 800; letter-spacing: 0.14em; color: var(--teal-strong); }
+    .academic-item strong { display: block; margin-bottom: 0.8mm; font-size: 8pt; font-weight: 700; line-height: 1.4; color: var(--navy-900); }
+    .academic-item p { font-size: 7.2pt; line-height: 1.4; color: var(--muted); }
+    .edu-note { margin-top: 2.6mm; font-size: 6.9pt; font-style: italic; line-height: 1.5; color: #7b8792; }
+
+    .contact-band {
+      position: relative; overflow: hidden;
+      margin-top: 4.4mm; padding: 4.8mm 6.2mm 4mm;
+      color: var(--ivory);
+      background: radial-gradient(80% 100% at 95% 0%, rgba(46, 211, 195, 0.18), transparent 58%),
+        linear-gradient(155deg, #05111d 0%, #071827 50%, #0a2135 100%);
+      border-radius: 4mm;
+    }
+    .contact-band::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 0.7mm; background: linear-gradient(90deg, var(--teal-strong), var(--teal), transparent); }
+    .contact-band > * { position: relative; z-index: 1; }
+    .contact-title { margin-top: 1.8mm; font-family: var(--display); font-size: 18pt; font-weight: 500; line-height: 1.12; letter-spacing: -0.015em; color: var(--ivory); }
+    .contact-title em { color: var(--teal); font-weight: 500; }
+    .contact-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 7mm; margin-top: 3.4mm; align-items: start; }
+    .contact-email { display: inline-block; padding-bottom: 1.2mm; border-bottom: 0.3mm solid rgba(245, 241, 232, 0.28); font-family: var(--display); font-size: 19pt; font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; color: var(--ivory); white-space: nowrap; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 2.2mm; margin-top: 3.2mm; }
+    .contact-btn { display: inline-flex; align-items: center; gap: 1.6mm; padding: 2mm 3.4mm; border-radius: 1.1mm; font-size: 7.3pt; font-weight: 700; line-height: 1.2; }
+    .contact-btn--primary { background: var(--teal); color: #04212b; }
+    .contact-btn--ghost { border: 0.3mm solid rgba(245, 241, 232, 0.22); color: rgba(245, 241, 232, 0.82); }
+    .contact-list { display: grid; gap: 2.6mm; }
+    .contact-list li { display: flex; gap: 2.6mm; align-items: flex-start; padding-bottom: 2.4mm; border-bottom: 0.25mm solid rgba(255, 255, 255, 0.12); }
+    .contact-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .contact-list small { display: block; margin-bottom: 0.5mm; font-size: 5.9pt; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(245, 241, 232, 0.42); }
+    .contact-list strong, .contact-list a { display: block; font-size: 8pt; font-weight: 600; line-height: 1.45; color: rgba(245, 241, 232, 0.9); }
+    .contact-list .sub { display: block; margin-top: 0.4mm; font-size: 7pt; font-weight: 500; color: rgba(245, 241, 232, 0.48); }
+    .contact-dot { width: 1.4mm; height: 1.4mm; margin-top: 1.6mm; flex: none; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 1.2mm rgba(46, 211, 195, 0.13); }
+    .contact-band-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2mm 6mm; margin-top: 3.2mm; padding-top: 2.4mm; border-top: 0.25mm solid rgba(255, 255, 255, 0.13); font-size: 6.9pt; font-weight: 600; color: rgba(245, 241, 232, 0.55); }
+    .contact-band-foot a { color: var(--teal); }
+  </style>
+</head>
+<body>
+
+  <!-- ====================================================================
+       PAGE 1 — COUVERTURE
+       ==================================================================== -->
+  <section class="page cover">
+    <div class="cover-bg" aria-hidden="true">
+      <span class="cover-orb cover-orb--one"></span>
+      <span class="cover-orb cover-orb--two"></span>
+    </div>
+    <div class="page-inner cover-inner">
+      <div class="cover-top">
+        <div class="cover-brand">
+          <span class="mini-mark">GB<span>.</span></span>
+          <div><strong>Genest Bantsimba</strong><small>IT Operations &amp; Projects</small></div>
+        </div>
+        <span class="cover-edition">Portfolio · Édition 2026</span>
+      </div>
+
+      <div class="cover-main">
+        <div class="cover-copy">
+          <p class="cover-eyebrow">IT Operations &amp; Project Management</p>
+          <h1>De la maîtrise des opérations IT au <em>pilotage</em> des projets.</h1>
+          <p class="cover-lead">Ingénieur IT chez Myriad Connect et diplômé d’un MBA en Management de Projets IT, je fais le lien entre la disponibilité des services, la qualité du support et la coordination des actions.</p>
+          <div class="cover-actions">
+            <span class="cover-chip"><i></i>Ops &amp; Support</span>
+            <span class="cover-chip"><i></i>Incident Management</span>
+            <span class="cover-chip"><i></i>Coordination de projets IT</span>
+          </div>
+          <div class="cover-facts">
+            <div><span>Basé à</span><strong>Dakar, Sénégal</strong></div>
+            <div><span>Expérience actuelle</span><strong>Myriad Connect</strong></div>
+            <div><span>Diplôme</span><strong>MBA Management de Projets IT</strong></div>
+          </div>
+        </div>
+
+        <div class="cover-visual">
+          <span class="cover-halo" aria-hidden="true"></span>
+          <div class="cover-card">
+            <div class="cover-topline"><span>Portfolio · 2026</span><span>Dakar, SN</span></div>
+            <div class="cover-frame">
+              <span class="cover-ring" aria-hidden="true"></span>
+              <div class="cover-mono" aria-hidden="true"><span class="g">G</span><span class="b">B</span></div>
+              <span class="cover-frame-cap">Ingénieur IT · Opérations &amp; Projets</span>
+            </div>
+            <div class="cover-caption">
+              <strong>Genest Bantsimba</strong>
+              <span>Ingénieur Ops-Support · Myriad Connect</span>
+            </div>
+          </div>
+          <div class="cover-float cover-float--mba">
+            <span class="float-icon"><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c3 2 9 2 12 0v-4.5M22 9v6"/></svg></span>
+            <div><small>Diplômé</small><strong>MBA Management<br>de Projets IT</strong></div>
+          </div>
+          <div class="cover-float cover-float--focus">
+            <span class="pulse-dot"></span>
+            <div><small>Terrain d’expertise</small><strong>Ops · Support · Projets</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cover-bottom">
+        <div class="cover-bottom-contact">
+          <a href="mailto:genestbantsimba@gmail.com"><i></i>genestbantsimba@gmail.com</a>
+          <a href="https://www.linkedin.com/in/genest-bantsimba/"><i></i>linkedin.com/in/genest-bantsimba</a>
+          <span><i></i>+221 70 871 31 04</span>
+        </div>
+        <span class="cover-bottom-note">Portfolio professionnel</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       PAGE 2 — PROFIL & POSITIONNEMENT
+       ==================================================================== -->
+  <section class="page page--ivory">
+    <div class="page-inner">
+      <div class="page-head">
+        <div class="page-head-brand">
+          <span class="mini-mark">GB<span>.</span></span>
+          <div>Genest Bantsimba<small>IT Operations &amp; Project Management</small></div>
+        </div>
+        <span class="page-head-label">01 / Profil &amp; positionnement</span>
+      </div>
+
+      <div class="section-head">
+        <span class="kicker">Profil &amp; positionnement</span>
+        <h2 class="section-title">Un profil hybride, entre <em>exigence technique</em> et vision projet.</h2>
+        <p class="section-lead">Mon parcours associe l’exploitation des systèmes, le support opérationnel et la coordination technique.</p>
+      </div>
+
+      <div class="profile-grid">
+        <div class="profile-copy">
+          <p class="profile-lead">J’interviens dans des environnements où la disponibilité des services, la qualité du traitement des incidents et la communication entre les parties prenantes sont essentielles.</p>
+          <p>Mon expérience chez <strong>Myriad Connect</strong> et <strong>Huawei</strong> m’a permis de développer une compréhension concrète des opérations IT, du diagnostic technique à la coordination des actions de résolution. Au quotidien, je cherche à rendre les incidents plus lisibles, les actions plus coordonnées et les processus plus fiables.</p>
+          <p>Mon <strong>MBA en Management de Projets IT</strong> renforce cette expérience par une approche structurée de la planification, du suivi et de l’amélioration des activités. Je souhaite aujourd’hui évoluer vers des fonctions qui combinent opérations IT, gestion de projets, amélioration des processus et coordination d’équipes.</p>
+        </div>
+
+        <aside class="value-panel">
+          <span class="value-panel-label">Carte de positionnement</span>
+          <h3>Trois leviers de valeur</h3>
+          <ol class="value-list">
+            <li><span>01</span><div><strong>Fiabiliser</strong><p>Maintenir les services, traiter les incidents et analyser les causes racines.</p></div></li>
+            <li><span>02</span><div><strong>Coordonner</strong><p>Aligner les équipes techniques, les clients et les parties prenantes autour d’actions claires.</p></div></li>
+            <li><span>03</span><div><strong>Structurer</strong><p>Clarifier les processus, suivre les actions et installer une dynamique d’amélioration continue.</p></div></li>
+          </ol>
+          <div class="value-panel-foot"><span>IT Operations</span><i></i><span>Project Management</span></div>
+        </aside>
+      </div>
+
+      <div class="facts-row">
+        <div class="fact-cell"><span>Localisation</span><strong>Dakar, Sénégal</strong><small>Mobilité internationale</small></div>
+        <div class="fact-cell"><span>Langues</span><strong>Anglais intermédiaire</strong><small>Conversation technique en réunions</small></div>
+        <div class="fact-cell"><span>Expérience actuelle</span><strong>Myriad Connect</strong><small>Ingénieur Ops-Support · depuis août 2022</small></div>
+        <div class="fact-cell"><span>Diplôme</span><strong>MBA Management de Projets IT</strong><small>HECI · 2023 — 2025</small></div>
+      </div>
+
+      <div class="roles-block">
+        <p class="block-label">Fonctions visées</p>
+        <ul class="chips">
+          <li>IT Project Manager</li>
+          <li>Chef de projet IT</li>
+          <li>Scrum Master</li>
+          <li>IT Operations Manager</li>
+          <li>Responsable Support &amp; Operations</li>
+          <li>Coordinateur de projets IT</li>
+        </ul>
+      </div>
+
+      <div class="method-band">
+        <div>
+          <span class="kicker kicker--light">Ma méthode de travail</span>
+          <h3>Du signal à l’amélioration, en quatre temps.</h3>
+        </div>
+        <ol class="method-steps">
+          <li><span>01</span><strong>Diagnostiquer</strong><p>Comprendre le symptôme, les logs et l’impact réel.</p></li>
+          <li><span>02</span><strong>Coordonner</strong><p>Mobiliser les bonnes équipes et clarifier les responsabilités.</p></li>
+          <li><span>03</span><strong>Structurer</strong><p>Transformer les actions en plan suivi et lisible.</p></li>
+          <li><span>04</span><strong>Améliorer</strong><p>Capitaliser, documenter et faire évoluer les pratiques.</p></li>
+        </ol>
+      </div>
+
+      <div class="page-foot">
+        <span>Genest Bantsimba — Portfolio professionnel · Édition 2026</span>
+        <span>Page 02 / 06</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================================
+       PAGE 3 — EXPERTISES
+       ==================================================================== -->
+  <section class="page">
+    <div class="page-inner">
+      <div class="page-head">
+        <div class="page-head-brand">
+          <span class="mini-mark">GB<span>.</span></span>
+          <div>Genest Bantsimba<small>IT Operations &amp; Project Management</small></div>
+        </div>
+        <span class="page-head-label">02 / Expertises</span>
+      </div>
+
+      <div class="section-head">
+        <span class="kicker">Expertises</span>
+        <h2 class="section-title">Quatre familles de compétences, une même logique : <em>rendre le SI plus fiable</em> et les activités plus lisibles.</h2>
+        <p class="section-lead">Des compétences opérationnelles éprouvées en production, complétées par une culture projet et processus.</p>
+      </div>
+
+      <div class="expertise-grid">
+        <article class="expertise-card">
+          <div class="expertise-top">
+            <span class="expertise-num">01</span>
+            <span class="expertise-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01M12 7h5M12 17h5"/></svg></span>
+          </div>
+          <p class="expertise-kicker">Fiabiliser le socle technique</p>
+          <h3>IT Operations &amp; Infrastructure</h3>
+          <p class="expertise-desc">Administrer, superviser et diagnostiquer les environnements de production pour préserver la disponibilité des services.</p>
+          <ul class="chips">
+            <li>Administration Windows</li><li>Linux / RHEL</li><li>Environnements de production</li><li>Supervision</li><li>Analyse des logs</li><li>MySQL</li><li>HAProxy</li><li>rsyslog</li><li>chrony</li><li>Diagnostic technique</li>
+          </ul>
+        </article>
+
+        <article class="expertise-card">
+          <div class="expertise-top">
+            <span class="expertise-num">02</span>
+            <span class="expertise-icon"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 1-8.5 6"/><path d="M3 4v5h5"/><path d="M12 8v4l2.8 1.7"/></svg></span>
+          </div>
+          <p class="expertise-kicker">Maîtriser le cycle de vie des incidents</p>
+          <h3>IT Service Management</h3>
+          <p class="expertise-desc">Traiter, suivre et documenter les incidents et problèmes, avec une exigence de qualité de service et de communication.</p>
+          <ul class="chips">
+            <li>Incident Management</li><li>Problem Management</li><li>Support opérationnel</li><li>Suivi des SLA</li><li>Gestion des tickets</li><li>Reporting</li><li>Amélioration continue</li><li>Coordination technique</li>
+          </ul>
+        </article>
+
+        <article class="expertise-card">
+          <div class="expertise-top">
+            <span class="expertise-num">03</span>
+            <span class="expertise-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>
+          </div>
+          <p class="expertise-kicker">Faire avancer les activités avec méthode</p>
+          <h3>Project Management</h3>
+          <p class="expertise-desc">Structurer les priorités, suivre les actions et aligner les contributions autour d’objectifs et d’échéances partagés.</p>
+          <ul class="chips">
+            <li>Coordination de projets IT</li><li>Suivi des activités</li><li>Gestion des priorités</li><li>Suivi des actions</li><li>Communication avec les parties prenantes</li><li>Approche Agile</li><li>Fondamentaux Scrum</li>
+          </ul>
+        </article>
+
+        <article class="expertise-card">
+          <div class="expertise-top">
+            <span class="expertise-num">04</span>
+            <span class="expertise-icon"><svg viewBox="0 0 24 24"><rect x="2.5" y="9" width="7" height="6" rx="1.5"/><rect x="14.5" y="3" width="7" height="6" rx="1.5"/><rect x="14.5" y="15" width="7" height="6" rx="1.5"/><path d="M9.5 12H12M12 12V6h2.5M12 12v6h2.5"/></svg></span>
+          </div>
+          <p class="expertise-kicker">Rendre les processus visibles et améliorables</p>
+          <h3>Process Management</h3>
+          <p class="expertise-desc">Cartographier les flux opérationnels, formaliser les rôles et identifier les points d’amélioration avec une lecture partagée.</p>
+          <ul class="chips">
+            <li>Cartographie des processus</li><li>BPMN</li><li>Analyse des processus métiers</li><li>Identification des axes d’amélioration</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="method-band">
+        <div>
+          <span class="kicker kicker--light">Ma méthode de travail</span>
+          <h3>Du signal à l’amélioration, en quatre temps.</h3>
+        </div>
+        <ol class="method-steps">
+          <li><span>01</span><strong>Diagnostiquer</strong><p>Comprendre le symptôme, les logs et l’impact réel.</p></li>
+          <li><span>02</span><strong>Coordonner</strong><p>Mobiliser les bonnes équipes et clarifier les responsabilités.</p></li>
+          <li><span>03</span><strong>Structurer</strong><p>Transformer les actions en plan suivi et lisible.</p></li>
+          <li><span>04</span><strong>Améliorer</strong><p>Capitaliser, documenter et faire évoluer les pratiques.</p></li>
+        </ol>
+      </div>
+
+      <div class="page-foot">
+        <span>Genest Bantsimba — Portfolio professionnel · Édition 2026</span>
+        <span>Page 03 / 06</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       PAGE 4 — EXPÉRIENCES
+       ==================================================================== -->
+  <section class="page page--light">
+    <div class="page-inner">
+      <div class="page-head">
+        <div class="page-head-brand">
+          <span class="mini-mark">GB<span>.</span></span>
+          <div>Genest Bantsimba<small>IT Operations &amp; Project Management</small></div>
+        </div>
+        <span class="page-head-label">03 / Expériences</span>
+      </div>
+
+      <div class="section-head">
+        <span class="kicker">Parcours</span>
+        <h2 class="section-title">Une progression du terrain cloud et infrastructure vers les <em>opérations</em> et le pilotage.</h2>
+        <p class="section-lead">Deux expériences structurantes, complétées par un socle solide en administration systèmes, réseaux et support.</p>
+      </div>
+
+      <article class="experience experience--first">
+        <div class="experience-meta">
+          <span class="pill pill--current">Expérience actuelle</span>
+          <p class="experience-date">Depuis août 2022</p>
+          <h3>Myriad Connect</h3>
+          <p class="experience-role">Ingénieur Ops-Support</p>
+          <p class="experience-place">Dakar, Sénégal · Fintech &amp; télécoms</p>
+        </div>
+        <div class="experience-body">
+          <p class="experience-summary">Assurer la disponibilité des plateformes, piloter le traitement des incidents et fluidifier la coordination entre les équipes techniques et les clients.</p>
+          <div class="experience-grid">
+            <div class="experience-item"><h4>Exploitation &amp; production</h4><p>Administration Windows et Linux, supervision et maintien en conditions opérationnelles des services USSD et des plateformes Cellcube, Cellgate, OMA, Tango et SCE.</p></div>
+            <div class="experience-item"><h4>Incidents &amp; diagnostic</h4><p>Gestion des incidents techniques, analyse des causes racines (RCA) et diagnostic des environnements MySQL, HAProxy et Linux.</p></div>
+            <div class="experience-item"><h4>Coordination &amp; clients</h4><p>Coordination avec les équipes techniques, suivi des actions correctives et communication avec les clients et les équipes opérationnelles.</p></div>
+            <div class="experience-item"><h4>Reporting &amp; amélioration</h4><p>Reporting opérationnel, suivi de production et contribution à l’amélioration des processus de support.</p></div>
+          </div>
+          <ul class="tag-row"><li>Windows</li><li>Linux</li><li>MySQL</li><li>HAProxy</li><li>Zendesk</li><li>Supervision</li></ul>
+        </div>
+      </article>
+
+      <article class="experience">
+        <div class="experience-meta">
+          <p class="experience-date">Janvier 2021 — Juin 2022</p>
+          <h3>Huawei</h3>
+          <p class="experience-role">Ingénieur Cloud Computing</p>
+          <p class="experience-place">Dakar, Sénégal</p>
+        </div>
+        <div class="experience-body">
+          <p class="experience-summary">Exploitation, déploiement et maintien en condition opérationnelle d’infrastructures cloud et IaaS.</p>
+          <div class="experience-grid">
+            <div class="experience-item"><h4>Cloud &amp; IaaS</h4><p>Maintenance des serveurs cloud, déploiement de Huawei Cloud Stack / FusionSphere IaaS et contrôles de santé des serveurs.</p></div>
+            <div class="experience-item"><h4>Mises à jour &amp; stockage</h4><p>Mise à niveau des plateformes HCS et ManageOne, configuration de la réplication SAN.</p></div>
+            <div class="experience-item"><h4>Infrastructure &amp; réseau</h4><p>Configuration de switches, extension de serveurs IaaS et remplacement de composants matériels.</p></div>
+            <div class="experience-item"><h4>Support &amp; exploitation</h4><p>Ouverture et suivi de tickets, support technique et vérification de la disponibilité des équipements.</p></div>
+          </div>
+          <ul class="tag-row"><li>Huawei Cloud Stack</li><li>FusionSphere</li><li>HCS</li><li>ManageOne</li><li>SAN</li><li>Switches</li></ul>
+        </div>
+      </article>
+
+      <div class="other-experiences">
+        <div class="other-head">
+          <span class="block-label">Autres expériences</span>
+          <span>Le socle opérationnel du parcours : support, systèmes et réseaux.</span>
+        </div>
+        <div class="other-grid">
+          <article class="other-item">
+            <div class="other-top"><h4>SIAD – Tampico</h4><span>Mai 2019 — Mai 2022</span></div>
+            <p class="other-role">Administrateur systèmes et réseaux · prestataire</p>
+            <p>Administration Windows et réseau, maintenance informatique, configuration de serveurs et extension d’un réseau local.</p>
+          </article>
+          <article class="other-item">
+            <div class="other-top"><h4>Majorel Afrique</h4><span>Mai 2020 — Janvier 2021</span></div>
+            <p class="other-role">Senior Agent PayPal France · Support principal</p>
+            <p>Accompagnement des agents, analyse des performances et remontée des bugs identifiés par les clients.</p>
+          </article>
+          <article class="other-item">
+            <div class="other-top"><h4>Service Technique Amazon.fr</h4><span>Oct. 2018 — Mai 2020</span></div>
+            <p class="other-role">Talk To an Expert (TTE)</p>
+            <p>Support technique niveau 1 des équipements électroniques et informatiques vendus et expédiés par Amazon.</p>
+          </article>
+          <article class="other-item">
+            <div class="other-top"><h4>INTELLECT</h4><span>Avril — Août 2017</span></div>
+            <p class="other-role">Conseiller technique SFR ADSL</p>
+            <p>Rétablissement des lignes des abonnés et accompagnement sur les services voix, données et TV.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="page-foot">
+        <span>Genest Bantsimba — Portfolio professionnel · Édition 2026</span>
+        <span>Page 04 / 06</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================================
+       PAGE 5 — PROJETS & RÉALISATIONS
+       ==================================================================== -->
+  <section class="page page--ivory">
+    <div class="page-inner">
+      <div class="page-head">
+        <div class="page-head-brand">
+          <span class="mini-mark">GB<span>.</span></span>
+          <div>Genest Bantsimba<small>IT Operations &amp; Project Management</small></div>
+        </div>
+        <span class="page-head-label">04 / Projets &amp; réalisations</span>
+      </div>
+
+      <div class="section-head">
+        <span class="kicker">Projets &amp; réalisations</span>
+        <h2 class="section-title">Trois réalisations, trois façons de créer de la valeur : <em>piloter</em>, stabiliser, structurer.</h2>
+        <p class="section-lead">Des projets ancrés dans les opérations IT, présentés avec le même souci de clarté : objectif, démarche, compétences et valeur apportée.</p>
+      </div>
+
+      <!-- Projet 01 -->
+      <article class="project-card">
+        <div class="project-side">
+          <div>
+            <span class="project-index">Projet 01</span>
+            <h3 class="project-side-title">Reporting SLA Zendesk</h3>
+          </div>
+          <div class="project-side-foot">
+            <span class="pill pill--progress">En conception</span>
+            <small>Aperçu conceptuel</small>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Automatisation du reporting SLA Zendesk</h3>
+          <p class="project-sub">Mieux piloter le support grâce à une lecture claire des SLA et de la qualité des tickets.</p>
+          <div class="project-cols">
+            <div class="project-block">
+              <h4>Objectif &amp; dispositif</h4>
+              <p>Donner aux équipes support une vision fiable et régulière de la performance SLA, sans consolidation manuelle. Trois rapports complémentaires : SLA mensuel, SLA hebdomadaire et analyse qualité des tickets.</p>
+            </div>
+            <div class="project-block">
+              <h4>Compétences mobilisées</h4>
+              <ul class="chips"><li>Reporting</li><li>Suivi des SLA</li><li>Gestion des tickets</li><li>Zendesk</li><li>Amélioration continue</li><li>Coordination technique</li></ul>
+            </div>
+          </div>
+          <div class="project-value-line">
+            <span>Valeur apportée</span>
+            <p>Un pilotage plus proactif : objectiver les tendances, mettre en évidence les informations manquantes et orienter les recommandations d’amélioration du support.</p>
+          </div>
+          <p class="project-note">Initiative en cours de conception : les trois rapports ne sont pas présentés comme déployés ou pleinement opérationnels.</p>
+        </div>
+      </article>
+
+      <!-- Projet 02 -->
+      <article class="project-card">
+        <div class="project-side">
+          <div>
+            <span class="project-index">Projet 02</span>
+            <h3 class="project-side-title">Production IT &amp; Incident Management</h3>
+          </div>
+          <div class="project-side-foot">
+            <span class="pill pill--field">Retour d’expérience</span>
+            <small>Schéma anonymisé</small>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Production IT &amp; Incident Management</h3>
+          <p class="project-sub">Diagnostiquer vite, comprendre la cause racine et coordonner la résolution.</p>
+          <div class="project-cols">
+            <div class="project-block">
+              <h4>Ce que cette expérience m’a appris à faire</h4>
+              <ul class="project-list">
+                <li><strong>Diagnostiquer</strong> les incidents de production à partir des journaux et des métriques.</li>
+                <li><strong>Suivre</strong> les plateformes télécoms et fintech sensibles : USSD, Cellcube, Cellgate, OMA, Tango et SCE.</li>
+                <li><strong>Identifier</strong> les causes racines, coordonner les actions correctives et documenter les actions engagées.</li>
+              </ul>
+            </div>
+            <div class="project-block">
+              <h4>Compétences mobilisées</h4>
+              <ul class="chips"><li>Incident Management</li><li>Problem Management</li><li>Analyse des logs</li><li>Supervision</li><li>MySQL</li><li>HAProxy</li><li>Linux</li><li>Coordination technique</li></ul>
+            </div>
+          </div>
+          <div class="project-value-line">
+            <span>Valeur apportée</span>
+            <p>Réduire l’impact des incidents, sécuriser le retour à la normale et transformer chaque événement en apprentissage opérationnel.</p>
+          </div>
+          <p class="project-note">Compétence issue de l’expérience chez Myriad Connect — exemples anonymisés, sans donnée client.</p>
+        </div>
+      </article>
+
+      <!-- Projet 03 -->
+      <article class="project-card">
+        <div class="project-side">
+          <div>
+            <span class="project-index">Projet 03</span>
+            <h3 class="project-side-title">Process Management &amp; BPMN</h3>
+          </div>
+          <div class="project-side-foot">
+            <span class="pill pill--learning">Travaux pédagogiques</span>
+            <small>Exemple pédagogique anonymisé</small>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Process Management &amp; BPMN</h3>
+          <p class="project-sub">Rendre un processus visible, compréhensible et améliorable.</p>
+          <div class="project-cols">
+            <div class="project-block">
+              <h4>Démarche</h4>
+              <ul class="project-list">
+                <li><strong>Comprendre</strong> le processus, ses acteurs et ses règles de gestion.</li>
+                <li><strong>Modéliser</strong> les flux en BPMN : événements, activités, passerelles et rôles.</li>
+                <li><strong>Analyser</strong> les ruptures, les boucles et les points de contrôle, puis proposer des axes de simplification et de suivi.</li>
+              </ul>
+            </div>
+            <div class="project-block">
+              <h4>Compétences mobilisées</h4>
+              <ul class="chips"><li>Cartographie des processus</li><li>BPMN</li><li>Analyse des processus métiers</li><li>Structuration des flux opérationnels</li><li>Amélioration continue</li></ul>
+            </div>
+          </div>
+          <div class="project-value-line">
+            <span>Valeur apportée</span>
+            <p>Une lecture partagée du processus, utile à la formalisation des rôles, à la montée en compétences des équipes et à la priorisation des améliorations.</p>
+          </div>
+          <p class="project-note">Travaux adossés au badge BPMN CARTOPRO’S — Université Jean Moulin Lyon 3. Exemples pédagogiques uniquement, sans processus interne exposé.</p>
+        </div>
+      </article>
+
+      <div class="page-foot">
+        <span>Genest Bantsimba — Portfolio professionnel · Édition 2026</span>
+        <span>Page 05 / 06</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       PAGE 6 — FORMATION, CERTIFICATIONS & CONTACT
+       ==================================================================== -->
+  <section class="page">
+    <div class="page-inner">
+      <div class="page-head">
+        <div class="page-head-brand">
+          <span class="mini-mark">GB<span>.</span></span>
+          <div>Genest Bantsimba<small>IT Operations &amp; Project Management</small></div>
+        </div>
+        <span class="page-head-label">05 / Formation &amp; contact</span>
+      </div>
+
+      <div class="section-head" style="margin-bottom:4mm;">
+        <span class="kicker">Formation &amp; certifications</span>
+        <h2 class="section-title">Des acquis structurés pour passer de l’exécution au <em>pilotage</em>.</h2>
+        <p class="section-lead">Un MBA, une formation à la cartographie BPMN et une formation Agile : trois briques complémentaires pour relier technologies, processus et management.</p>
+      </div>
+
+      <div class="edu-grid">
+        <article class="edu-feature">
+          <div>
+            <div class="edu-top">
+              <span class="edu-icon"><svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c3 2 9 2 12 0v-4.5M22 9v6"/></svg></span>
+              <span class="edu-tag">Diplôme · 2023 — 2025</span>
+            </div>
+            <span class="edu-school">HECI</span>
+            <h3>MBA en Management de Projets IT</h3>
+            <p>Formation en management et pilotage de projets informatiques. Elle structure aujourd’hui ma lecture des projets, des risques et des parties prenantes, et renforce ma capacité à faire le lien entre le terrain technique et les objectifs d’ensemble.</p>
+          </div>
+          <div class="edu-feature-foot"><span>Management</span><i></i><span>Pilotage de projets IT</span><i></i><span>Leadership</span></div>
+        </article>
+
+        <div class="edu-stack">
+          <article class="edu-light">
+            <div class="edu-top">
+              <span class="edu-icon edu-icon--light"><svg viewBox="0 0 24 24"><path d="M12 2.5 14.6 5l3.5-.2.7 3.4 3 1.8-1.6 3.1 1.6 3.1-3 1.8-.7 3.4-3.5-.2L12 23.5 9.4 21l-3.5.2-.7-3.4-3-1.8L3.8 12.9 2.2 9.8l3-1.8.7-3.4L9.4 4.8 12 2.5Z"/><path d="m8.5 12 2.3 2.3 4.7-4.8"/></svg></span>
+              <span class="edu-tag edu-tag--light">Badge de réussite</span>
+            </div>
+            <h3>Introduction à la cartographie des processus métiers avec BPMN</h3>
+            <p class="edu-school-line">CARTOPRO’S — Université Jean Moulin Lyon 3</p>
+            <p>Comprendre, modéliser et analyser les processus métiers pour identifier les axes d’amélioration et structurer les flux opérationnels.</p>
+          </article>
+
+          <article class="edu-light">
+            <div class="edu-top">
+              <span class="edu-icon edu-icon--light"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 1-8.5 6"/><path d="M3 4v5h5"/><path d="M12 8v4l2.8 1.7"/></svg></span>
+              <span class="edu-tag edu-tag--light">Formation suivie</span>
+            </div>
+            <h3>Formation Agile</h3>
+            <p class="edu-school-line">Plateforme HP</p>
+            <p>Formation suivie via la plateforme HP, en cohérence avec l’approche Agile et les fondamentaux Scrum mobilisés dans le suivi des activités.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="academic-strip">
+        <span class="block-label">Socle académique</span>
+        <div class="academic-list">
+          <div class="academic-item"><span>2014 — 2016</span><strong>Licence en administration des systèmes et réseaux</strong><p>IPG / ISTI</p></div>
+          <div class="academic-item"><span>2014 — 2016</span><strong>DTS en administration des réseaux et systèmes</strong><p>IPG / ISTI</p></div>
+          <div class="academic-item"><span>2012 — 2013</span><strong>Baccalauréat F2, option électronique</strong><p>Lycée Technique Industriel Ier Mai</p></div>
+        </div>
+      </div>
+      <p class="edu-note">Les éléments présentés distinguent les diplômes, les formations suivies et le badge de réussite obtenu. Aucune certification non obtenue n’est mentionnée.</p>
+
+      <div class="contact-band">
+        <span class="kicker kicker--light">Contact</span>
+        <h2 class="contact-title">Parlons de vos opérations, de vos projets — <em>et de la suite</em>.</h2>
+        <div class="contact-grid">
+          <div>
+            <a class="contact-email" href="mailto:genestbantsimba@gmail.com">genestbantsimba@gmail.com</a>
+            <div class="contact-actions">
+              <a class="contact-btn contact-btn--primary" href="mailto:genestbantsimba@gmail.com?subject=Opportunit%C3%A9%20IT%20Operations%20%2F%20Projet">Proposer un échange ↗</a>
+              <a class="contact-btn contact-btn--ghost" href="https://www.linkedin.com/in/genest-bantsimba/">Profil LinkedIn ↗</a>
+            </div>
+          </div>
+          <ul class="contact-list">
+            <li><i class="contact-dot"></i><div><small>Téléphone</small><strong>+221 70 871 31 04 <span class="sub" style="display:inline;margin-left:1.4mm;">Sénégal</span></strong><strong>+33 7 45 72 10 81 <span class="sub" style="display:inline;margin-left:1.4mm;">France</span></strong></div></li>
+            <li><i class="contact-dot"></i><div><small>Localisation</small><strong>Dakar, Sénégal</strong><span class="sub">Mobilité internationale</span></div></li>
+          </ul>
+        </div>
+        <div class="contact-band-foot">
+          <span>Portfolio en ligne : <a href="https://genestbantsimba94.github.io/">genestbantsimba94.github.io</a></span>
+          <span>LinkedIn : <a href="https://www.linkedin.com/in/genest-bantsimba/">linkedin.com/in/genest-bantsimba</a></span>
+        </div>
+      </div>
+
+      <div class="page-foot">
+        <span>Genest Bantsimba — Portfolio professionnel · Édition 2026</span>
+        <span>Page 06 / 06</span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
